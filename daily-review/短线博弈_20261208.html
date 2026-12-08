@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A股短线博弈复盘 — 2026-12-08（次日计划 12-09）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{--up:#e63946;--down:#2d6a4f;--ink:#1f2430;--sub:#5b6472;--line:#e4e8ee;--bg:#f6f8fb;--card:#fff;--accent:#2b5a9e;--warn:#b26a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;font-size:14px}
+.wrap{max-width:1080px;margin:0 auto;padding:22px 18px 60px}
+header{background:linear-gradient(135deg,#1b3a63,#2b5a9e);color:#fff;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+header h1{margin:0;font-size:27px;letter-spacing:1px}
+header .meta{margin-top:8px;opacity:.9;font-size:13px}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:3px 12px;margin-right:8px;font-size:12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--accent)}
+h3{font-size:15px;margin:18px 0 9px;color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef3fa;font-weight:600}
+tr:nth-child(even) td{background:#fafbfd}
+.up{color:var(--up);font-weight:600}
+.down{color:var(--down);font-weight:600}
+.flat{color:var(--sub)}
+.lead{background:#eef3fa;border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;margin:8px 0}
+.note{color:var(--sub);font-size:12.5px;margin:8px 0}
+.warnbox{background:#fff6e8;border:1px solid #f0d6a8;border-left:4px solid var(--warn);padding:10px 14px;border-radius:6px;margin:10px 0;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.card{border:1px solid var(--line);border-radius:9px;padding:12px;background:#fbfcfe}
+.card .n{font-size:12px;color:var(--sub)}
+.card .v{font-size:20px;font-weight:700;margin-top:3px}
+.card .s{font-size:12px;color:var(--sub);margin-top:2px}
+.chart{width:100%;height:320px;margin:8px 0}
+ul{margin:8px 0;padding-left:22px}
+li{margin:5px 0}
+code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:12px}
+.tag{display:inline-block;border-radius:4px;padding:1px 7px;font-size:11px;margin-right:5px}
+.t-hit{background:#fdecec;color:var(--up)}
+.t-miss{background:#e9f2ec;color:var(--down)}
+.t-obs{background:#eef1f6;color:var(--sub)}
+footer{text-align:center;color:var(--sub);font-size:12px;margin-top:24px}
+.disc{background:#f0f2f6;border-radius:8px;padding:12px;text-align:center;color:var(--sub);font-size:12.5px;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>A股短线博弈复盘</h1>
+  <div class="meta"><span class="badge">复盘日 2026-12-08（周二）</span><span class="badge">次日计划 12-09（周三）</span><span class="badge">数据源 腾讯自选股 westock-mcp</span></div>
+  <div class="meta">市场定性：<b>超跌反包 · 普涨修复主升日</b> —— 创业板 5 日跌 5.4% 后放量反包，涨停 111 / 跌停 10、红盘率 93%；军工与有色资源双主线，风格从小盘切回均衡，上证50 唯一收绿。</div>
+</header>
+
+<!-- ============ 附：前一日计划总结复盘 ============ -->
+<section>
+<h2>附：前一日计划总结复盘（计划日 12-07 → 目标交易日 12-08）</h2>
+<p class="lead">对 <code>短线博弈_20261207.html</code>「十、次日操作计划」逐条核对 12-08 真实行情（开/高/低/收、5 日线、止损、涨跌停）。目标交易日从普跌冰点切为普涨反包，消费分支内部严重分化、回避区集体踏空。</p>
+<h3>逐条对比</h3>
+<table>
+<tr><th>计划方向 / 标的</th><th>原条件</th><th>12-08 实际（收 / 涨跌）</th><th>5 日线 / 止损</th><th>归类</th></tr>
+<tr><td>大消费中军：贵州茅台600519 / 五粮液000858 / 泸州老窖000568</td><td>吃喝板块净流为正 + 回踩不破 5 日线 + 业绩修复催化持续</td><td class="down">1502.00 −2.01% / 76.59 −0.33% / 87.83 −0.31%</td><td>白酒当日主力净流 <b>−8.57 亿</b>（3 日累计 +16.37 亿转弱）；茅台收 1502.00 微破 MA5≈1502.93</td><td><span class="tag t-miss">条件未触发·应空仓</span>白酒分支前置失效，三只下跌，空仓正确；茅台微破线触发离场</td></tr>
+<tr><td>大消费中军：伊利股份600887 / 格力电器000651 / 海尔智家600690</td><td>同上（饮料乳品 / 白电分支）</td><td>伊利 34.60 <span class="down">−1.00%</span> / 格力 40.56 <span class="down">−1.02%</span> / 海尔 22.81 <span class="flat">+0.04%</span></td><td>饮料乳品当日 +1.21 亿（正）、伊利 MA5≈33.78 守住；白电当日 −2.25 亿（负），格力 MA5≈40.40 守住</td><td><span class="tag t-hit">触发有效 1 / 未触发 2</span>伊利双前置满足但收跌 −1.00%（分歧回踩兑现亏损）；格力/海尔白电净流转负应空仓</td></tr>
+<tr><td>贵金属中军：山东黄金600547 / 西部黄金601069 / 中金黄金600489</td><td>金价催化持续 + 板块净流为正 + 换手充分</td><td class="up">25.24 +4.95% / 22.95 +7.24% / 19.24 +6.47%</td><td>贵金属当日净流 <b>+12.65 亿</b>、3 日累计 +10.64 亿；三只均放量站上 MA5（24.34 / 21.64 / 18.09）</td><td><span class="tag t-hit">条件触发且可执行</span>三只全部兑现，贵金属是最强计划方向</td></tr>
+<tr><td>绝对高位仅观察：华映科技000536 / 格尔软件603232 / 博菲电气001255 / 神州信息000555 / 电科网安002268</td><td>一字缩量防 A 杀，不买入，仅情绪风向标</td><td>华映 4.49 <span class="up">+2.75%</span>（盘中 3.93 触及跌停后地天）/ 格尔 21.86 <span class="up">+2.58%</span>（盘中最低 19.81）/ 博菲 27.90 <span class="down">−0.57%</span> / 神州 13.42 <span class="up">+3.39%</span> / 电科 20.46 <span class="up">+10.00% 4板</span></td><td>华映振幅 16.25%、格尔 10.28%、博菲 19.14%，换手剧烈</td><td><span class="tag t-obs">观察正确</span>未接高位，电科 4 板属纪律内赚不到；高位剧震验证不接力</td></tr>
+<tr><td>低位试错：新乳业002946 / 燕京啤酒000729 / 珠江啤酒002461 / 惠而浦600983 / 晓程科技300139</td><td>分时弱转强 + 放量过左峰 + 板块净流为正；高标炸板或消费高标批量断板则整体停用</td><td>新乳业 19.10 <span class="flat">−0.05%</span> / 燕京 12.59 <span class="up">+1.53%</span> / 珠江 8.82 <span class="up">+0.57%</span> / 惠而浦 9.42 <span class="up">+3.06%</span> / 晓程 38.99 <span class="up">+5.95%</span></td><td>饮料乳品 +1.21 亿、非白酒 +0.78 亿、休闲食品 +2.35 亿、贵金属 +12.65 亿均正；燕京/珠江/惠而浦/晓程放量过左峰且守 MA5</td><td><span class="tag t-hit">触发有效 4 / 未触发 1</span>新乳业未过左峰；其余四只兑现，高标未收盘断板故整体未停用</td></tr>
+<tr><td>④ 回避区：算力/半导体/元件/军工/自动化设备</td><td>不碰</td><td class="up">航天装备 +7.81%、贵金属 +6.52%、军工电子 +4.86%、通用设备 +4.47%、半导体 +3.38%、通信设备 +2.71%</td><td>半导体当日净流 +102.22 亿、通信设备 +32.66 亿，但 3 日累计仍为负</td><td><span class="tag t-miss">误判·漏接</span>回避一刀切过严：军工/半导体/机器人当日大反包，踏空主升段</td></tr>
+</table>
+<p><b>命中率：触发有效 8 / 可执行计划 14 ≈ 57%</b>（可执行 = ①容量中军 9 条 + ③低位试错 5 条；②高位仅观察、④回避区不计入）。接错 0；止损/离场 1（茅台微破 MA5）；漏接集中在军工全链、半导体、机器人和回避区个股。</p>
+<h3>可改进点（3 条以内）</h3>
+<ul>
+<li>回避区一刀切失效：12-07 因 3 日资金为负把军工/半导体全列回避，12-08 二者反包领涨。回避区应加「当日主力净流 &gt; 50 亿 + 行业级催化落地」的解除开关，避免系统性踏空。</li>
+<li>大消费应按白酒 / 饮料乳品 / 白电三个子板块分别设净流前置，12-08 白酒转负而饮料乳品仍正，合并判定会掩盖分支分化。</li>
+<li>高位「炸板即整体停用」应改为「收盘翻绿或跌停」触发：华映盘中触及跌停后地天收 +2.75%、格尔盘中 −7% 收 +2.58%，盘中开关误伤了当日四只低位有效标的。</li>
+</ul>
+</section>
+
+<!-- ============ 附二：量学入选个股跟踪复盘 ============ -->
+<section>
+<h2>附二：量学入选个股跟踪复盘（基准 2026-12-07）</h2>
+<p class="note">基准表 <code>量学选股_潜伏板块全成分_20261207.html</code>（数据截至 2026-12-07，无红标）。跟踪窗口 = 基准日之后至 12-08 的全部交易日 → 仅 <b>12-08 一个交易日</b>。基准价 = 表内「收盘」，止损参考 = 表内 fwrow「收盘跌破价」；全部行情为腾讯自选股真实日线。基准日距复盘 1 个交易日，未超 10 日。</p>
+<h3>逐只跟踪（8 只）</h3>
+<table>
+<tr><th>方向 / 代码 / 名称</th><th>基准收盘</th><th>12-08 收盘</th><th>累计涨跌</th><th>止损参考</th><th>触发 / 破位判定</th><th>后续处理</th></tr>
+<tr><td>大消费 / 000651 格力电器</td><td>40.98</td><td class="down">40.56</td><td class="down">−1.02%</td><td>40.38</td><td>冲高 41.40 后收阴、量能缩至 33.4 万手（前日 42.4 万手），非放量过左峰；守 MA5≈40.40、未破止损</td><td>转观察</td></tr>
+<tr><td>大消费 / 600887 伊利股份</td><td>34.95</td><td class="down">34.60</td><td class="down">−1.00%</td><td>33.43</td><td>高 35.14 越左峰但收阴缩量，未构成有效触发；守 MA5≈33.78，未破止损</td><td>转观察</td></tr>
+<tr><td>大消费 / 600519 贵州茅台</td><td>1532.88</td><td class="down">1502.00</td><td class="down">−2.01%</td><td>1498.74</td><td>高 1535 越左峰后收 −2.01%、量缩，未触发；收盘微破 MA5≈1502.93，但未破表内止损 1498.74</td><td>转观察</td></tr>
+<tr><td>大消费 / 000729 燕京啤酒</td><td>12.40</td><td class="up">12.59</td><td class="up">+1.53%</td><td>11.56</td><td>阳线放量过左峰（高 12.69 &gt; 12.48，量 42.3 万手 / 5 日均 34.3 万手 = 1.24 倍），未破位</td><td>继续跟踪</td></tr>
+<tr><td>大消费 / 002946 新乳业</td><td>19.11</td><td class="down">19.10</td><td class="down">−0.05%</td><td>18.06</td><td>高 19.27 未过左峰 19.30、量缩，未触发；守 MA5≈18.32，未破止损</td><td>转观察</td></tr>
+<tr><td>大消费 / 002461 珠江啤酒</td><td>8.77</td><td class="up">8.82</td><td class="up">+0.57%</td><td>8.44</td><td>阳线放量过左峰（高 8.88 &gt; 8.83，量 10.5 万手 / 5 日均 8.1 万手 = 1.29 倍），未破位</td><td>继续跟踪</td></tr>
+<tr><td>贵金属 / 601069 西部黄金</td><td>21.40</td><td class="up">22.95</td><td class="up">+7.24%</td><td>21.26</td><td>放量涨停未封住但收 +7.24%，高 23.00 &gt; 21.98，量比 1.61，未破位</td><td>继续跟踪</td></tr>
+<tr><td>贵金属 / 600547 山东黄金</td><td>24.05</td><td class="up">25.24</td><td class="up">+4.95%</td><td>23.85</td><td>放量过左峰（高 25.52 &gt; 24.61，量比 1.37），未破位</td><td>继续跟踪</td></tr>
+</table>
+<h3>汇总</h3>
+<div class="cards">
+<div class="card"><div class="n">有效跟踪（①触发未破位）</div><div class="v up">4 / 8</div><div class="s">燕京/珠江/西部黄金/山东黄金</div></div>
+<div class="card"><div class="n">条件未触发（②观察）</div><div class="v">4 / 8</div><div class="s">格力/伊利/茅台/新乳业</div></div>
+<div class="card"><div class="n">触发止损（③离场）</div><div class="v">0 / 8</div><div class="s">均未收盘跌破表内止损价</div></div>
+<div class="card"><div class="n">平均累计涨跌</div><div class="v up">+1.28%</div><div class="s">涨=红 / 跌=绿</div></div>
+</div>
+<p><b>按潜伏方向强弱：</b>贵金属 <span class="up">+6.10%</span> ＞ 大消费防御 <span class="down">−0.33%</span>。贵金属 2 只全部触发有效且贡献全部正收益；大消费 6 只仅燕京、珠江触发，茅台收盘微破 5 日线但未破表内止损。涨停/连板：本期无涨停（西部黄金盘中触板未封）。</p>
+<h3>量学参数可改进点（3 条以内，不改历史结论）</h3>
+<ul>
+<li>贵金属方向连续两期触发有效率高（12-07 入选 2 只、12-08 再入选 6 只），且 3 日板块资金密度 0.97 亿/只居首，应把「板块资金密度」作为方向顶层权重，而非只看个股评分。</li>
+<li>大消费组 6 只中 4 只「高过左峰但收阴缩量」被识别为未触发，判定准确；建议把该形态单列为「假突破观察」标签，便于次日剔除。</li>
+<li>茅台收盘 1502.00 微破 MA5≈1502.93 却未破表内止损 1498.74，两种口径冲突；建议止损参考统一为「表内止损价 ∧ MA5」的孰高者，避免 5 日线口径提前洗出。</li>
+</ul>
+<p class="note">与次日计划衔接：本节 4 只「触发动作已现且未破位」标的（燕京啤酒、珠江啤酒、西部黄金、山东黄金）已一并列入「十、次日操作计划」的次日开盘关注清单作观察（标注来自量学跟踪池）；不新增买入建议，不改动导入文件内容。以上为「条件→触发→离场」框架跟踪记录，<b>不构成投资建议</b>。</p>
+</section>
+
+<!-- ============ 一、大盘概览 ============ -->
+<section>
+<h2>一、大盘概览</h2>
+<div class="cards">
+<div class="card"><div class="n">上证指数</div><div class="v up">+1.08%</div><div class="s">3639.59｜盘中低 3583.17</div></div>
+<div class="card"><div class="n">深证成指</div><div class="v up">+1.59%</div><div class="s">10768.18</div></div>
+<div class="card"><div class="n">创业板指</div><div class="v up">+1.51%</div><div class="s">2335.84｜5 日仍 −5.40%</div></div>
+<div class="card"><div class="n">科创50</div><div class="v up">+2.84%</div><div class="s">1366.16｜振幅 6.49%</div></div>
+<div class="card"><div class="n">两市成交</div><div class="v">1.56 万亿</div><div class="s">缩 1658 亿 / 10 日均 88.9%</div></div>
+<div class="card"><div class="n">涨 / 跌 / 涨停 / 跌停</div><div class="v up">5235 / 312</div><div class="s">涨停 111｜跌停 10｜红盘率 93%</div></div>
+</div>
+<p class="lead"><b>定性：超跌反包普涨日，但量能未同步放大。</b>沪指早盘下探 3583 后单边回升，收盘 3639.59 站上 5/10/20 日线；深成、创业板、科创 50、中证 1000（+3.26%）、北证 50（+3.75%）全线反包，唯上证50 −0.06%、国有大行 −1.93% 收绿 — 典型的「权重红利让位、题材小盘进攻」。成交 1.56 万亿较昨日缩 1658 亿，为 10 日均量的 88.9%，属缩量修复而非增量总攻。创 10 日新高 667 只、创 5 日新高 845 只，破位家数大幅收敛。</p>
+<div id="c1" class="chart"></div>
+<p class="note">技术面：沪指 MA5 3638.14 / MA20 3601.14 / BOLL 上轨 3724.16，MACD 柱转正 26.95，RSI6 56.72，短期修复通道打开；中期均线 MA60 3720、MA250 3944 仍构成上方压制。</p>
+</section>
+
+<!-- ============ 二、情绪周期定位 ============ -->
+<section>
+<h2>二、情绪周期定位</h2>
+<p class="lead"><b>周期定位：冰点次日 → 修复主升初段（进攻），但需次日换手确认。</b>涨停 111 / 跌停 10、红盘率 93%、连板高度 4 板，量温度由冰点跳升至偏热；最高标电科网安 7 天 5 板（连续 4 板）换手 19.26%，属换手连板而非缩量一字，情绪结构健康。</p>
+<div class="cards">
+<div class="card"><div class="n">量温度</div><div class="v up">偏热</div><div class="s">涨停 111 / 跌停 10 / 封板体量回升</div></div>
+<div class="card"><div class="n">识主线</div><div class="v up">双主线</div><div class="s">军工航天 + 有色资源；半导体/机器人跟随</div></div>
+<div class="card"><div class="n">测亏钱效应</div><div class="v up">大幅收敛</div><div class="s">跌停从 49 → 10；大跌 &gt;7% 仅 19 只</div></div>
+<div class="card"><div class="n">空仓检验</div><div class="v up">可小仓</div><div class="s">主升次日防分歧，追高盈亏比不足</div></div>
+</div>
+<ul>
+<li><b>判持筹心态：</b>昨日普跌被套盘在反包日大量解套，但成交未放大说明抛压释放不充分；次日若高开冲高回落，解套盘会二次兑现。</li>
+<li><b>风格：</b>中证1000 +3.26% &gt; 沪深300 +0.49% &gt; 上证50 −0.06%，小盘弹性显著；但 10 日维度中证1000 +6.48%、沪深300 +1.26%，成长修复仍处补涨阶段。</li>
+<li><b>退潮信号：</b>跌停重回 40 以上、涨停跌破 60、成交跌破 1.4 万亿、军工/有色高标批量断板 → 减仓动作。</li>
+</ul>
+</section>
+
+<!-- ============ 三、龙头梯队·绝对高位 ============ -->
+<section>
+<h2>三、龙头梯队·绝对高位</h2>
+<table>
+<tr><th>标的</th><th>高度 / 属性</th><th>板型 / 换手</th><th>次日定位</th></tr>
+<tr><td>电科网安 002268</td><td class="up">4 连板（7 天 5 板）｜量子密码 + 信创</td><td>换手板 19.26%，振幅 14.03%，最低 17.85 后封 20.46；机构净买 1.04 亿</td><td>空间板风向标；一字缩量不接，分歧换手不破均价线才作观察</td></tr>
+<tr><td>捷荣技术 002855 / 华立股份 603038 / 长虹美菱 000521</td><td>3 连板｜消费电子 / 装修建材 / 白电</td><td>消费分支今分化（白电 −1.10%），长虹美菱逆势涨停属分支高标</td><td>分支龙头分歧观察，断板即视为消费线退潮信号</td></tr>
+<tr><td>华映科技 000536 / 格尔软件 603232</td><td>前高位断板反抽｜面板 / 信创</td><td>华映盘中 3.93 触跌停后地天收 +2.75%、振幅 16.25%；格尔最低 19.81 收 +2.58%、换手 37.2%</td><td>剧震高标，只作情绪温度计，不参与</td></tr>
+<tr><td>航天电子 600879 / 四川黄金 001337</td><td>首板｜航天装备 / 贵金属</td><td>航天电子尾盘急拉涨停、主力净流 2.69 亿；四川黄金涨停、净流 1.21 亿</td><td>新主线首板龙头，次日看换手承接而非一字高度</td></tr>
+</table>
+<p class="note">高位纪律：4 板电科网安已入高潮区，只观察不接力；中位股（三进四/四进五）一律高风险区。</p>
+</section>
+
+<!-- ============ 四、低位试错·绝对低位 ============ -->
+<section>
+<h2>四、低位试错·绝对低位</h2>
+<p>今日 111 只涨停中首板 98 只、2 板 9 只，低位供给充足。重点观察三类：</p>
+<ul>
+<li><b>军工航天首板群：</b>航天动力600343 / 航天电子600879 / 四创电子600990 / 航发科技600391 / 爱乐达300696（20cm） / 智明达688636（20cm，科创仅观察不导入）。行业级催化：珠海航展新装备 + 商业航天订单，板块 9/9 普涨。</li>
+<li><b>机器人 / 通用设备 20cm 弹性：</b>华辰装备300809（20cm、主力净流 7290 万）、祥明智能301226（20cm）、景业智能688290（20cm，观察）。催化来自 Optimus 2027Q4 量产预期与物理AI产业推进。</li>
+<li><b>有色首板：</b>四川黄金001337、中国铀业001280、闽发铝业002578（3 日累计涨幅偏离 20% 已异动）、北方铜业000737。工业金属当日 +20.60 亿净流，但 3 日累计仅 +0.27 亿，需次日确认。</li>
+</ul>
+<p class="note">低位试错仅在「分时弱转强 + 放量过左峰 + 板块净流为正」同时满足时小仓；高位断板或高标批量炸板则整体停用。</p>
+</section>
+
+<!-- ============ 五、亏钱效应扫描 ============ -->
+<section>
+<h2>五、亏钱效应扫描</h2>
+<p class="lead"><b>亏钱效应显著收敛但未清零：</b>跌停 10 家（昨日 49）、跌幅 &gt;7% 仅 19 只，但高位断板股与红利权重仍有局部 A 杀。</p>
+<table>
+<tr><th>方向</th><th>代表表现</th><th>信号含义</th></tr>
+<tr><td>国有大行 / 红利</td><td class="down">国有大行 −1.93%（0/6 上涨、净流 −10.30 亿）；股份制银行 −0.59%、白酒 −1.74%、白电 −1.10%</td><td>防御抱团瓦解，资金从红利切向进攻；红利止损盘未完全释放</td></tr>
+<tr><td>昨日高位股</td><td class="down">博菲电气 −0.57%（振幅 19.14%）、格尔软件盘中 −7%、华映科技盘中跌停</td><td>高位股日内剧震，接力盈亏比极差；盘中地天不等于次日安全</td></tr>
+<tr><td>龙虎榜卖出侧</td><td class="down">联创电子 −10.02%、德业股份 −9.81%、快意电梯 −9.49%、大唐电信 −9.95%、东华软件 −10.01%</td><td>机构席位集中在高位与业绩证伪股卖出，回避破位反抽</td></tr>
+</table>
+</section>
+
+<!-- ============ 六、板块轮动与题材时机 ============ -->
+<section>
+<h2>六、板块轮动与题材时机</h2>
+<table>
+<tr><th>板块</th><th>涨跌幅</th><th>主力净流（当日）</th><th>消息驱动（方向 / 级别 / 来源）</th><th>周期阶段</th></tr>
+<tr><td>航天装备Ⅱ</td><td class="up">+7.81%</td><td class="up">+4.42 亿</td><td class="up">珠海航展新装备亮相 + 超 200 架大单 + 商业航天政策催化；行业级 / 展会与产业订单 / 腾讯自选股新闻接口</td><td>启动日（9/9 普涨）</td></tr>
+<tr><td>贵金属</td><td class="up">+6.52%</td><td class="up">+12.65 亿（3 日 +10.64 亿）</td><td class="up">央行连续增持黄金 + 现货金重返 3800 美元 + 瑞银维持 5000 美元目标；行业级 / 宏观与海外映射 / 新闻接口</td><td>发酵加速（11/11 普涨）</td></tr>
+<tr><td>渔业 / 农产品加工</td><td class="up">+6.31% / +3.56%</td><td class="up">+4.42 亿 / +4.41 亿</td><td>暂无独立行业级消息，跟随资源与消费题材联动；个股级涨停（獐子岛、东方海洋）</td><td>首日异动（换手率高）</td></tr>
+<tr><td>军工电子Ⅱ / 航空装备Ⅱ</td><td class="up">+4.86% / +4.67%</td><td class="up">+8.49 亿 / +4.50 亿</td><td class="up">国盛证券维持军工增持、关注航展新装备；行业级 / 行业观点 + 展会催化 / 新闻接口</td><td>启动初期（59/60、45/46 普涨）</td></tr>
+<tr><td>通用设备 / 自动化设备</td><td class="up">+4.47% / +3.79%</td><td class="up">+25.76 亿 / +13.46 亿</td><td class="up">Optimus 2027Q4 量产预期 + 梁文锋物理AI布局；行业级 / 产业事件 / 新闻接口</td><td>反抽修复（3 日资金仍负）</td></tr>
+<tr><td>半导体</td><td class="up">+3.38%</td><td class="up">+102.22 亿（3 日 −18.01 亿）</td><td class="up">国产算力应用持续深化 + 算力金属到货；行业级 / 产业数据 / 新闻接口</td><td>超跌反抽（未过前期高潮）</td></tr>
+<tr><td>小金属 / 工业金属</td><td class="up">+4.04% / +2.98%</td><td class="up">+10.59 亿 / +20.60 亿</td><td class="up">钼年内涨近五成、算力金属海外订单排产延伸至数年；行业级 / 产业价格与订单 / 新闻接口</td><td>工业金属启动、小金属 3 日资金仍负</td></tr>
+<tr><td>白酒Ⅱ / 饮料乳品</td><td class="down">−1.74% / +0.05%</td><td class="down">−8.57 亿 / <span class="up">+1.21 亿</span></td><td>茅台 320 亿中期分红 + 控货去库存的昨日催化进入兑现分歧；行业级但已消化</td><td>分歧退潮（白酒 7/19 上涨）</td></tr>
+<tr><td>国有大型银行Ⅱ / 电力</td><td class="down">−1.93% / −0.12%</td><td class="down">−10.30 亿 / −4.41 亿</td><td>暂无新增行业级催化，防御资金撤出</td><td>退潮（大行 0/6 上涨）</td></tr>
+</table>
+<div id="c2" class="chart"></div>
+<div id="c3" class="chart"></div>
+</section>
+
+<!-- ============ 七、连板天梯 ============ -->
+<section>
+<h2>七、连板天梯</h2>
+<p>连板高度 4 板（电科网安），3 板 3 只（捷荣技术、华立股份、长虹美菱），2 板 9 只，首板 98 只。晋级结构呈「底部极宽、腰部偏窄」，说明资金偏好首板扩散而非接力高度。</p>
+<div id="c4" class="chart"></div>
+<p class="note">2 板群：华翔股份、会稽山、天元智能、西安饮食、夏厦精密、新坐标、绿康生化、中央商场、新疆火炬 —— 消费/资源占多数，次日看能否出现 3 板承接。</p>
+</section>
+
+<!-- ============ 八、龙虎榜博弈 ============ -->
+<section>
+<h2>八、龙虎榜博弈</h2>
+<table>
+<tr><th>标的</th><th>机构买入</th><th>解读</th></tr>
+<tr><td>北特科技 603009</td><td class="up">净买 2.25 亿（5 家机构席位）</td><td>机器人零部件方向机构集中加仓，与通用设备/自动化资金共振</td></tr>
+<tr><td>电科网安 002268</td><td class="up">净买 1.04 亿（3 家机构席位）</td><td>4 板高标机构接力，换手 19.26%，明日分歧关键</td></tr>
+<tr><td>中京电子 002579 / 华宝股份 300741</td><td class="up">净买 0.47 亿 / 0.53 亿</td><td>PCB 与食品添加方向资金回补，属超跌反抽</td></tr>
+<tr><td>闽发铝业 002578</td><td class="up">净买 2.92 亿（4 家机构席位）</td><td>工业金属 3 日涨幅偏离 20% 已异动，龙虎榜资金推动明显</td></tr>
+<tr><td>凡拓数创 301313 / 宁波东力 002164 / 华翔股份 603112</td><td class="down">机构净卖 1.00 亿 / 1.29 亿 / 1.35 亿</td><td>高位与连板股机构兑现，与 12-08 普涨形成背离，警惕次日分歧</td></tr>
+</table>
+</section>
+
+<!-- ============ 九、风险评估与仓位纪律 ============ -->
+<section>
+<h2>九、风险评估与仓位纪律</h2>
+<ul>
+<li><b>量能风险：</b>普涨但成交缩至 1.56 万亿（10 日均 88.9%），无量反包的持续性存疑；若次日继续缩量且高开低走，视为一日游。</li>
+<li><b>结构风险：</b>涨停 111 只但 3 板仅 3 只，首板占 88%，接力高度不足；高位股日内 16%~19% 振幅说明分歧剧烈。</li>
+<li><b>方向切换风险：</b>军工/有色的 3 日资金累计分化明显（贵金属 +10.64 亿、工业金属 +0.27 亿、军工电子 −9.38 亿），仅当日净流为正的方向可继续跟踪。</li>
+<li><b>仓位纪律：</b>反包次日防高开分歧，总仓 ≤40%；中军回踩低吸单票 ≤8%，低位试错单票 ≤3%~5%；破 5 日线或板块净流转负即离场。</li>
+</ul>
+</section>
+
+<!-- ============ 十、次日操作计划 ============ -->
+<section>
+<h2>十、次日操作计划（次日交易日 2026-12-09 周三）</h2>
+<p><b>总仓位 ≤40%</b>｜反包次日先验证换手，核心是「贵金属延续 + 工业金属确认」，军工只做换手承接不追高开。</p>
+<h3>① 容量中军回踩低吸（须满足「板块净流为正 + 守5日线」双前置）</h3>
+<table>
+<tr><th>标的</th><th>条件</th><th>操作</th><th>止损</th></tr>
+<tr><td>贵金属中军：山东黄金600547 / 西部黄金601069 / 中金黄金600489 / 紫金矿业601899</td><td>贵金属板块净流维持为正、金价催化延续、回踩不破 5 日线</td><td>分歧回踩小仓低吸，不追一字/高开；紫金为容量锚（当日主力净流 6.79 亿）</td><td>收盘破 5 日线或板块净流转负离场</td></tr>
+<tr><td>工业金属中军：江西铜业600362 / 洛阳钼业603993 / 云铝股份000807</td><td>工业金属 3 日累计净流保持为正（当前 +0.27 亿，极弱）、铜铝价格催化延续、守 5 日线</td><td>仅放量过左峰后参与，3 日净流再转负则整组停用</td><td>收盘破 5 日线或 3 日净流转负离场</td></tr>
+</table>
+<h3>② 绝对高位（仅观察，不接力）</h3>
+<p>电科网安002268（4 板）、捷荣技术002855 / 华立股份603038 / 长虹美菱000521（3 板）、华映科技000536 / 格尔软件603232（高位剧震）—— 只作情绪风向标，不买入。电科若一字缩量防 A 杀，若换手不破均价线可继续观察。</p>
+<h3>③ 低位试错（首板/20cm弹性，单票≤3%~5%）</h3>
+<p>贵金属弹性：晓程科技300139 / 四川黄金001337 / 湖南白银002716；工业金属：闽发铝业002578（异动股仅观察）/ 北方铜业000737 / 驰宏锌锗600497；机器人与通用设备：华辰装备300809 / 祥明智能301226；信创：麦迪科技603990 / 二六三002467。<b>仅在</b>分时弱转强 + 放量过左峰 + 板块净流为正时小仓；电科网安断板或军工/有色高标批量断板 → 整体停用。</p>
+<h3>④ 回避/风险区（不碰）</h3>
+<p>国有大行 / 白酒 / 白色家电 / 股份制银行 / 电力（当日净流为负、退潮）、上海洗霸603200、锦龙股份000712、大业股份603278、海洋王002724、润建股份002929、ST股。量学跟踪池 4 只触发标的（燕京啤酒、珠江啤酒、西部黄金、山东黄金）仅作观察，不新增买入建议。</p>
+<h3>次日开盘关注清单（退潮信号=减仓动作）</h3>
+<ul>
+<li>① 电科网安能否换手续板、华映/格尔能否不再剧震——高位断板或跌停 = 减仓动作；</li>
+<li>② 贵金属能否连续第二日净流为正、四川黄金/西部黄金能否守住 5 日线——新主线断板 = 减仓动作；</li>
+<li>③ 工业金属 3 日累计净流能否脱离零轴（当前 +0.27 亿）——转负则整组停用；</li>
+<li>④ 航天装备/军工电子当日净流为正但 3 日仍负，能否连续两日净流为正——不能则视作一日游；</li>
+<li>⑤ 跌停家数能否维持 &lt;30、成交能否守住 1.5 万亿——跌停扩大且缩量则降仓至 ≤20%；</li>
+<li>⑥ 量学跟踪池 4 只触发标的（来自量学跟踪池，仅观察）：燕京啤酒、珠江啤酒、西部黄金、山东黄金——破左峰失败或板块转弱则转观察，不新增买入。</li>
+</ul>
+<p class="note">退潮信号=减仓动作：若跌停 &gt;40、创业板再次破 5 日线、成交缩至 1.4 万亿以下、军工/有色高标大面积炸板，则总仓降至 ≤20% 或空仓。本期开盘关注清单<b>含</b>量学跟踪池 4 只触发标的（仅作观察）。</p>
+</section>
+
+<!-- ============ 十一、潜伏埋伏方向 ============ -->
+<section>
+<h2>十一、潜伏埋伏方向（基于「10日内启动/发酵/分歧 + 未高潮」选股法）</h2>
+<p class="lead"><b>筛选流程：</b>① 扫描最近 5 份复盘（12-01~12-07）「六、板块轮动」及板块指数近 10 日走势 → 候选池；② 用腾讯自选股板块资金历史接口统计 <b>12-04 / 12-07 / 12-08 三个交易日主力净流累计</b>，按 2026-12-08 四条硬过滤逐项剔除；③ 通过者按「人均资金密度 = 3 日净流入 ÷ 成分股数（亿元/只）」降序取前 2~3 个板块；总市值接口未稳定返回，<b>市值密度数据不可用，仅按人均密度排序</b>。只输出板块，个股交给启动前打分模型统一选出。</p>
+<h3>候选池扫描（近 10 个交易日有启动 / 发酵 / 分歧动作）</h3>
+<p class="note">候选池：贵金属、工业金属、小金属、军工航天（航天装备/军工电子/航空装备）、通用设备/自动化设备、机器人、半导体/通信设备/元件、白酒/饮料乳品/休闲食品、渔业/农产品加工、个护用品/化妆品、房地产开发、银行红利、酒店餐饮。样本为最近 5 份报告，足够覆盖近 10 个交易日。</p>
+<h3>四条硬过滤结果（板块级真实资金，单位亿元）</h3>
+<table>
+<tr><th>板块</th><th>① 近 3 日主力净流累计</th><th>② 消息驱动级别</th><th>③ 启动结构</th><th>④ 未大规模高潮</th><th>结论</th></tr>
+<tr><td><b>贵金属</b></td><td class="up">−5.67 + 3.66 + 12.65 = <b>+10.64 亿</b>｜11 只｜人均 <b>0.97 亿/只（第 1）</b></td><td class="up">行业级：央行连续增持 + 金价重返 3800 美元 + 瑞银 5000 美元目标</td><td class="up">启动日 11/11 全红，四川黄金涨停、山金/中金/西部同步放量</td><td class="up">仅 1 只涨停、无批量连板，处发酵中段</td><td class="up"><b>入选 P0</b></td></tr>
+<tr><td><b>工业金属·算力金属</b></td><td class="up">−22.16 + 1.83 + 20.60 = <b>+0.27 亿</b>｜59 只｜人均 <b>0.005 亿/只（第 2，极弱）</b></td><td class="up">行业级：钼价年内涨近五成 + 算力金属海外订单排产延伸至数年</td><td class="up">当日 58/59 上涨，紫金/洛钼/云铝同步放量</td><td class="up">无涨停潮，闽发铝业 3 日偏离 20% 已异动需降权</td><td class="up"><b>入选 P1（资金临界，需次日确认）</b></td></tr>
+<tr><td>白酒Ⅱ</td><td class="up">+9.06 + 15.88 − 8.57 = +16.37 亿（正）</td><td>茅台分红催化已进入兑现分歧</td><td class="down">当日仅 7/19 上涨，结构松散</td><td class="down">前期涨停潮后转弱</td><td>剔除（启动结构松散 + 已分歧退潮）</td></tr>
+<tr><td>渔业 / 农产品加工 / 个护用品 / 化妆品</td><td class="up">+4.09 / +4.73 / +8.13 / +0.87 亿（正）</td><td class="down">仅为题材联动或消费复苏跟随，无独立行业级催化</td><td>普涨但缺行业主线</td><td>换手率高， fishery 14.25%</td><td>剔除（消息仅题材级 / 个股级）</td></tr>
+<tr><td>军工航天（航天装备 / 军工电子 / 航空装备）</td><td class="down">−1.69 / −9.38 / −10.71 亿（均为负）</td><td class="up">珠海航展 + 商业航天订单（行业级）</td><td class="up">9/9、59/60、45/46 普涨</td><td class="up">无批量连板</td><td>剔除（①近 3 日资金累计为负）</td></tr>
+<tr><td>半导体 / 通信设备 / 元件</td><td class="down">−18.01 / −149.69 / −157.44 亿</td><td>国产算力应用深化（行业级）</td><td>当日反抽普涨</td><td class="down">前期已高潮后退潮</td><td>剔除（③资金累计大幅为负 + 已高潮）</td></tr>
+<tr><td>通用设备 / 自动化设备 / 小金属</td><td class="down">−19.18 / −27.89 / −20.82 亿</td><td>物理AI量产 / 钼价上涨（行业级）</td><td>当日普涨</td><td>无高潮</td><td>剔除（①近 3 日资金累计为负）</td></tr>
+<tr><td>房地产开发 / 酒店餐饮</td><td class="up">开发 +4.85 亿 / 酒店 +2.93 亿（5 日口径为正）</td><td class="down">无新增行业级政策催化</td><td class="down">76/83 但无独立领涨结构</td><td>无高潮</td><td>剔除（消息非行业级 + 结构松散）</td></tr>
+</table>
+<div id="c5" class="chart"></div>
+<h3>入选板块框架（只选板块，不列个股）</h3>
+<ul>
+<li><b>贵金属（P0）</b>：10 日轨迹 = 12-04 启动（板块 +4.22%）→ 12-07 发酵（+2.61%）→ 12-08 加速（+6.52%）；四条依据见上表，人均密度 0.97 亿/只列候选池第 1。板块前提=金价维持强势 + 3 日净流保持为正 → 触发条件=行业级催化延续 + 放量过左峰的换手确认 → 离场条件=净流转负或高标批量断板。预期催化时间窗：央行购金数据 + 海外宏观数据 + 机构金价目标发酵（未来 1~2 周）。</li>
+<li><b>工业金属·算力金属（P1）</b>：10 日轨迹 = 12-04 分歧回撤（−22.16 亿净流）→ 12-07 缩量整理 → 12-08 启动（+2.98%、+20.60 亿）；四条依据见上表，人均密度 0.005 亿/只列第 2，但绝对额仅 +0.27 亿，属临界入选。板块前提=铜铝/钼价催化延续 + 3 日净流不转负 → 触发条件=放量过左峰 + 龙头不出现异动停牌核查 → 离场条件=3 日净流重新转负或闽发铝业等异动股批量停牌。预期催化时间窗：海外订单排产数据 + 钼/铜价格中枢上移（未来 1~2 周）。</li>
+</ul>
+<p class="disc">以上为基于量价与轮动规律的观察，不构成投资建议。个股层面已交由「启动前打分模型」统一选出，详见当日量学全成分表。</p>
+</section>
+
+<footer>
+<p>数据后端：腾讯自选股 westock-mcp（指数 / 板块 / 板块历史资金 / 个股资金 / 连板 / 龙虎榜 / 新闻 / 日线均为真实数据）｜数据截至 2026-12-08 收盘</p>
+<p class="disc">以上分析基于公开数据，不构成投资建议。市场有风险，决策需谨慎。</p>
+</footer>
+</div>
+<script>
+var C_UP='#e63946',C_DOWN='#2d6a4f';
+function mk(id,opt){var el=document.getElementById(id);if(!el||typeof echarts==='undefined')return;var c=echarts.init(el);c.setOption(opt);window.addEventListener('resize',function(){c.resize();});}
+var idx=['上证指数','深证成指','创业板指','科创50','上证50','沪深300','中证1000','中证500','中证红利','北证50'];
+var chg=[1.08,1.59,1.51,2.84,-0.06,0.49,3.26,2.65,0.57,3.75];
+mk('c1',{title:{text:'主要指数涨跌幅（%）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:60,right:20,bottom:60,top:40},xAxis:{type:'category',data:idx,axisLabel:{rotate:35,fontSize:10}},yAxis:{type:'value',axisLabel:{formatter:'{value}%'}},series:[{type:'bar',data:chg.map(function(v){return {value:v,itemStyle:{color:v>=0?C_UP:C_DOWN}};}),label:{show:true,position:'top',formatter:function(p){return p.value+'%';},fontSize:10}}]});
+var names=['航天装备','贵金属','渔业','金属新材料','军工电子','通用设备','国有大行','白酒','白色家电','股份制银行'];
+var pct=[7.81,6.52,6.31,5.58,4.86,4.47,-1.93,-1.74,-1.10,-0.59];
+mk('c2',{title:{text:'板块涨跌幅代表（%）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:80,right:30,bottom:30,top:40},xAxis:{type:'value',axisLabel:{formatter:'{value}%'}},yAxis:{type:'category',data:names.slice().reverse(),axisLabel:{fontSize:11}},series:[{type:'bar',data:pct.slice().reverse().map(function(v){return {value:v,itemStyle:{color:v>=0?C_UP:C_DOWN}};}),label:{show:true,position:'right',formatter:function(p){return p.value+'%';},fontSize:10}}]});
+var fn=['拓维信息','N猎奇智能','利欧股份','海光信息','中际旭创','天孚通信','瑞芯微','紫金矿业','江淮汽车','盛合晶微'];
+var fv=[10.70,9.98,9.34,7.94,7.36,7.05,6.94,6.79,5.48,4.92];
+mk('c3',{title:{text:'主力净流入 Top10（亿元）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:80,right:30,bottom:30,top:40},xAxis:{type:'value'},yAxis:{type:'category',data:fn.slice().reverse(),axisLabel:{fontSize:11}},series:[{type:'bar',data:fv.slice().reverse(),itemStyle:{color:C_UP},label:{show:true,position:'right',formatter:'{c}',fontSize:10}}]});
+mk('c4',{title:{text:'连板高度分布（只）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:50,right:20,bottom:30,top:40},xAxis:{type:'category',data:['首板','2板','3板','4板']},yAxis:{type:'value'},series:[{type:'bar',data:[98,9,3,1],itemStyle:{color:'#2b5a9e'},label:{show:true,position:'top',fontSize:11}}]});
+var bn=['贵金属','白酒','个护用品','饮料乳品','农产品加工','渔业','工业金属','军工电子','半导体','通信设备'];
+var bv=[10.64,16.37,8.13,7.16,4.73,4.09,0.27,-9.38,-18.01,-149.69];
+mk('c5',{title:{text:'候选板块近3日主力净流累计（亿元，12-04~12-08）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:90,right:40,bottom:30,top:40},xAxis:{type:'value'},yAxis:{type:'category',data:bn.slice().reverse(),axisLabel:{fontSize:11}},series:[{type:'bar',data:bv.slice().reverse().map(function(v){return {value:v,itemStyle:{color:v>=0?C_UP:C_DOWN}};}),label:{show:true,position:'right',formatter:'{c}',fontSize:10}}]});
+</script>
+</body>
+</html>
