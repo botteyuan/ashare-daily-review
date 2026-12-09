@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股短线博弈复盘 — 2026-12-09（次日计划 12-10）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{--up:#e63946;--down:#2d6a4f;--bg:#f7f8fa;--card:#fff;--ink:#1f2733;--sub:#6b7280;--line:#e5e7eb;--accent:#1d4ed8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 18px 60px}
+header.top{background:linear-gradient(135deg,#1a2a44,#2b3a67);color:#fff;border-radius:14px;padding:26px 28px;margin-bottom:22px;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+header h1{margin:0;font-size:27px;letter-spacing:1px}header .sub{margin-top:8px;color:#d7e0f0;font-size:14px}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border-radius:4px;padding:2px 10px;margin:6px 8px 0 0;font-size:12px}
+section{background:#fff;border:1px solid #e6e8eb;border-radius:10px;padding:18px 22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+h2{font-size:19px;margin:0 0 14px;padding-left:11px;border-left:4px solid #c1121f;color:#1a1a1a}
+h3{font-size:15px;margin:16px 0 8px;color:#333}
+p{font-size:13.5px;line-height:1.75;color:#333;margin:8px 0}
+.lead{background:#f8fafc;border-left:3px solid #94a3b8;padding:10px 14px;border-radius:0 6px 6px 0;color:#475569;font-size:13px}
+.note{color:#64748b;font-size:12px}
+.disc{color:#94a3b8;font-size:11.5px;font-style:italic;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin:10px 0}
+th{background:#f1f5f9;color:#334155;font-weight:600;padding:8px 9px;border:1px solid #e2e8f0;text-align:left;white-space:nowrap}
+td{padding:7px 9px;border:1px solid #e8edf2;color:#374151;vertical-align:top}
+tr:nth-child(even) td{background:#fafbfc}
+.up{color:var(--up)!important}.down{color:var(--down)!important}
+:root{--up:#e63946;--down:#2d6a4f}
+.chart{width:100%;height:320px;margin:12px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.card{background:#f8fafc;border:1px solid #e8edf2;border-radius:8px;padding:11px 13px}
+.card .k{font-size:11.5px;color:#64748b}.card .v{font-size:20px;font-weight:700;margin:3px 0}.card .s{font-size:11px;color:#94a3b8}
+ul{margin:8px 0;padding-left:22px;font-size:13px;line-height:1.8}li{margin:4px 0}
+.tag{display:inline-block;padding:1px 7px;border-radius:4px;font-size:11px;margin-right:5px}
+.t-red{background:#fde8e9;color:#c1121f}.t-green{background:#e3f2ed;color:#1b5e46}.t-gray{background:#eef1f4;color:#64748b}
+.pill{display:inline-block;padding:3px 9px;border-radius:12px;font-size:11.5px;background:#f1f5f9;color:#475569;margin:3px 5px 3px 0}
+footer{text-align:center;color:#94a3b8;font-size:11.5px;padding:18px 0 8px}
+code{background:#f1f5f9;padding:1px 4px;border-radius:3px;font-size:11.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header style="text-align:center;padding:22px 0 6px">
+<h1 style="font-size:27px;margin:0;color:#111827">A股短线博弈复盘</h1>
+<p style="color:#64748b;font-size:13px;margin:6px 0 0">2026-12-09（周三） · 次日计划 12-10（周四）</p>
+<span class="tag t-green">缩量退潮 · 高位分歧</span><span class="tag t-gray">科创50 独红</span><span class="tag t-gray">量子信创逆势</span>
+</header>
+
+<!-- ============ 附：前一日计划总结复盘 ============ -->
+<section>
+<h2>附：前一日计划总结复盘（计划日 12-08 → 目标交易日 12-09）</h2>
+<p class="lead">对 <code>短线博弈_20261208.html</code>「十、次日操作计划」逐条核对 12-09 真实行情。12-08 计划的双前置是「板块净流为正 + 守 5 日线」；12-09 贵金属板块主力净流 −1.84 亿、工业金属 −1.67 亿<b>双双重转负</b>，前置不成立 → 按纪律整组应空仓，实际盘面普跌验证了前置的有效性。</p>
+<h3>逐条对比（16 只可执行计划标的，开/高/低/收 + 前置判定）</h3>
+<table>
+<tr><th>计划标的</th><th>条件 / 操作</th><th>12-09 开/高/低/收</th><th>涨跌</th><th>归类</th></tr>
+<tr><td>山东黄金 600547</td><td>贵金属净流正+回踩守5日线低吸</td><td>24.95/25.30/24.78/25.00</td><td class="down">−0.95%</td><td>条件未触发（净流转负）→ 应空仓，规避小亏</td></tr>
+<tr><td>西部黄金 601069</td><td>同上</td><td>22.77/23.56/22.51/23.22</td><td class="up">+1.18%</td><td class="up">条件未触发但逆势收红 → 漏接（板块净流前置过严）</td></tr>
+<tr><td>中金黄金 600489</td><td>同上</td><td>18.97/19.13/18.74/18.90</td><td class="down">−1.77%</td><td>条件未触发 → 空仓正确</td></tr>
+<tr><td>紫金矿业 601899</td><td>同上</td><td>24.56/24.89/24.37/24.80</td><td class="down">−0.20%</td><td>条件未触发 → 空仓正确</td></tr>
+<tr><td>江西铜业 600362</td><td>工业金属3日净流≥0+回踩低吸</td><td>29.78/30.30/29.40/29.80</td><td class="down">−1.00%</td><td>条件未触发（当日净流转负）→ 空仓正确</td></tr>
+<tr><td>洛阳钼业 603993</td><td>同上</td><td>12.50/12.55/12.26/12.54</td><td class="down">−0.56%</td><td>条件未触发 → 空仓正确</td></tr>
+<tr><td>云铝股份 000807</td><td>同上</td><td>20.48/20.73/20.40/20.66</td><td class="up">+0.54%</td><td>条件未触发 → 漏接（幅度小）</td></tr>
+<tr><td>晓程科技 300139</td><td>低位一进二·放量过左峰</td><td>37.92/38.86/37.12/37.96</td><td class="down">−2.64%</td><td>条件未触发（缩量、板块转弱）→ 空仓正确</td></tr>
+<tr><td>四川黄金 001337</td><td>低位一进二·放量过左峰</td><td>37.18/38.43/36.31/37.85</td><td class="up">+1.28%</td><td>冲高回落，未有效放量过峰 → 漏接（幅度小）</td></tr>
+<tr><td>湖南白银 002716</td><td>低位一进二·放量过左峰</td><td>6.97/7.02/6.86/6.95</td><td class="down">−2.80%</td><td>缩量阴跌 → 空仓正确</td></tr>
+<tr><td>北方铜业 000737</td><td>回踩低吸</td><td>9.71/9.75/9.51/9.64</td><td class="down">−1.43%</td><td>条件未触发 → 空仓正确</td></tr>
+<tr><td>驰宏锌锗 600497</td><td>回踩低吸</td><td>6.87/6.87/6.77/6.84</td><td class="down">−1.16%</td><td>条件未触发 → 空仓正确</td></tr>
+<tr><td>华辰装备 300809</td><td>机器人20cm·一进二</td><td>22.60/23.46/21.66/21.80</td><td class="up">+2.11%</td><td class="up">高开冲高回落但收红 → 条件边界，漏接</td></tr>
+<tr><td>祥明智能 301226</td><td>机器人20cm·一进二</td><td>31.14/31.80/29.59/30.20</td><td class="down">−1.95%</td><td>冲高回落 → 空仓正确</td></tr>
+<tr><td>麦迪科技 603990</td><td>信创低位·一进二</td><td>20.21/20.42/19.29/19.92</td><td class="up">+0.40%</td><td>未放量过峰 → 漏接（幅度极小）</td></tr>
+<tr><td>二六三 002467</td><td>信创低位·一进二</td><td>4.52/5.07/4.44/5.07</td><td class="up">+9.98%</td><td class="up">放量涨停（2 板） → 唯一真触发有效</td></tr>
+</table>
+<h3>命中率与改进点</h3>
+<p><b>当日计划命中率：1 / 16 ≈ 6%</b>（严格「板块净流前置 + 放量触发」口径，仅二六三 1 只真触发有效）；<b>纪律零接错</b>：净流前置把 8 只贵金属/工业金属中军全部挡在门外，规避 5 只下跌；<b>误判（该接没接）3 只</b>：西部黄金 +1.18%、二六三 +9.98%（最大漏接）、华辰装备 +2.11%。16 只中飘红仅 6 只（37.5%），普跌环境下空仓纪律有效。</p>
+<ul>
+<li><b>改进 1</b>：板块净流单日转负即一刀切停用过严——西部黄金逆势 +1.18% 属个股阿尔法，宜增设「个股主力净流 > 3 亿」的放行通道（本日海光信息 +10.24 亿、中国长城 +7.55 亿即典型）。</li>
+<li><b>改进 2</b>：低位一进二遗漏二六三（+9.98%），其 12-08 已放量过左峰且通信服务个股逻辑独立，不应被「板块净流转负」整体否决；信创低位应单独按个股量比放行。</li>
+<li><b>改进 3</b>：高位观察标的华映科技 −10.02% 跌停、长虹美菱虽 4 板但四川长虹 −10.02% 跌停，回避区判断精准；建议把「集团内高标与低位联动破位」写入退潮确认条件。</li>
+</ul>
+<p class="disc">以上为基于真实行情的纪律复盘，不构成投资建议。</p>
+</section>
+
+<!-- ============ 附二：量学入选个股跟踪复盘 ============ -->
+<section>
+<h2>附二：量学入选个股跟踪复盘（基准 2026-12-08）</h2>
+<p class="lead">基准表 <code>量学选股_潜伏板块全成分_20261208.html</code>（数据截至 12-08，无「数据未更新」红标），入选 12 只：贵金属 6 + 工业金属·算力金属 6。基准日 12-08 → 复盘日 12-09，<b>跟踪窗口仅 12-09 一个交易日</b>；按表内止损参考价与「放量过左峰」触发动作逐只判定。</p>
+<table>
+<tr><th>代码</th><th>名称</th><th>方向</th><th>基准收盘</th><th>止损参考</th><th>12-09 收</th><th>累计涨跌</th><th>是否破位/触发</th><th>归类</th><th>后续处理</th></tr>
+<tr><td>002237</td><td>恒邦股份</td><td>贵金属</td><td>10.66</td><td>10.40</td><td>10.53</td><td class="down">−1.22%</td><td>缩量，未过左峰</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>000506</td><td>招金黄金</td><td>贵金属</td><td>14.64</td><td>13.56</td><td>15.08</td><td class="up">+3.01%</td><td class="up">量比1.04、收盘过左峰、未破位</td><td class="up">①触发有效</td><td class="up">继续跟踪（列入次日关注）</td></tr>
+<tr><td>002155</td><td>湖南黄金</td><td>贵金属</td><td>18.61</td><td>17.82</td><td>18.27</td><td class="down">−1.83%</td><td>缩量阴线，未触发</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>300139</td><td>晓程科技</td><td>贵金属</td><td>38.99</td><td>37.25</td><td>37.96</td><td class="down">−2.64%</td><td>高换手回落，未破止损</td><td>②条件未触发</td><td>转观察</td></tr>
+<tr><td>002716</td><td>湖南白银</td><td>贵金属</td><td>7.15</td><td>7.05</td><td>6.95</td><td class="down">−2.80%</td><td class="down">收盘 6.95 &lt; 止损 7.05</td><td class="down">③触发止损</td><td class="down">已离场剔除</td></tr>
+<tr><td>600547</td><td>山东黄金</td><td>贵金属</td><td>25.24</td><td>24.34</td><td>25.00</td><td class="down">−0.95%</td><td>缩量，未过左峰</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>600219</td><td>南山铝业</td><td>工业金属</td><td>4.27</td><td>4.18</td><td>4.28</td><td class="up">+0.23%</td><td class="up">收盘微过左峰、未破位</td><td class="up">①触发有效</td><td class="up">继续跟踪（列入次日关注）</td></tr>
+<tr><td>000758</td><td>中色股份</td><td>工业金属</td><td>5.18</td><td>5.09</td><td>5.11</td><td class="down">−1.35%</td><td>缩量回落，未触发</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>600362</td><td>江西铜业</td><td>工业金属</td><td>30.10</td><td>29.72</td><td>29.80</td><td class="down">−1.00%</td><td>缩量，未过左峰</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>601168</td><td>西部矿业</td><td>工业金属</td><td>25.92</td><td>25.52</td><td>25.80</td><td class="down">−0.46%</td><td>缩量，未过左峰</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>603993</td><td>洛阳钼业</td><td>工业金属</td><td>12.61</td><td>12.47</td><td>12.54</td><td class="down">−0.56%</td><td>缩量，未过左峰</td><td>②条件未触发</td><td>继续跟踪</td></tr>
+<tr><td>601212</td><td>白银有色</td><td>工业金属</td><td>4.61</td><td>4.49</td><td>4.51</td><td class="down">−2.17%</td><td>缩量回落，未破止损</td><td>②条件未触发</td><td>转观察</td></tr>
+</table>
+<h3>汇总</h3>
+<p><b>有效 2 / 12（招金黄金、南山铝业）｜止损被打 1 只（湖南白银 −2.80%，收盘破止损价）｜误判 0 只｜平均累计涨跌 <span class="down">−0.98%（绿）</span></b>；红 2 / 绿 10。窗口仅 1 日，判定以「触发动作 + 止损参考」为框架。</p>
+<p>按潜伏方向分组强弱：<span class="down">工业金属 −0.88%</span> &gt; <span class="down">贵金属 −1.07%</span>——两组均随板块资金转负回落，工业金属相对抗跌；招金黄金是唯一放量过左峰且未破位标的（+3.01%），南山铝业收盘微过左峰（+0.23%）。</p>
+<h3>量学参数可改进点（不改历史结论）</h3>
+<ul>
+<li>贵金属组 6 只中 5 只收绿、平均 −1.07%，「板块前提=缩量回踩不破 5 日线」在板块单日净流由 +12.65 亿转 −1.84 亿时会集体失效，建议前提加入「板块日净流不得由 +10 亿级单日反转为负」的过滤器。</li>
+<li>湖南白银止损 7.05 距基准 7.15 仅 −1.4%，次日 −2.80% 直接击穿；止损参考整体偏贴近收盘，建议对「小倍阳基因弱密码（8 分）」标的止损放宽至近 12 日支撑下沿。</li>
+<li>触发判定「放量过左峰」用收盘价 + 量比即可较好区分（招金黄金量比 1.04 触发 vs 其余缩量未触发），建议固定量比阈值 1.0 并在表内明确标注，减少主观判断。</li>
+</ul>
+<p class="note">与次日计划衔接：本节 2 只「①触发动作已现且未破位」标的（招金黄金 000506、南山铝业 600219）已列入「十、次日操作计划」的次日开盘关注清单作观察（标注来自量学跟踪池），不新增买入建议，不改动导入文件。</p>
+<p class="disc">以上为「条件→触发→离场」框架的跟踪记录，不构成投资建议。</p>
+</section>
+
+<!-- ============ 一、大盘概览 ============ -->
+<section>
+<h2>一、大盘概览</h2>
+<div class="cards">
+<div class="card"><div class="k">上证指数</div><div class="v down">3635.07</div><div class="s down">−0.12%｜成交 6859 亿</div></div>
+<div class="card"><div class="k">深证成指</div><div class="v down">10667.45</div><div class="s down">−0.94%</div></div>
+<div class="card"><div class="k">创业板指</div><div class="v down">2304.29</div><div class="s down">−1.35%</div></div>
+<div class="card"><div class="k">科创50</div><div class="v up">1381.00</div><div class="s up">+1.09%｜唯一红盘宽基</div></div>
+<div class="card"><div class="k">两市成交</div><div class="v">1.42 万亿</div><div class="s down">缩量 1359 亿（10日均 81%）</div></div>
+<div class="card"><div class="k">涨跌家数</div><div class="v"><span class="up">1024</span>/<span class="down">4463</span></div><div class="s">红盘率 18%（情绪低）</div></div>
+<div class="card"><div class="k">涨停/跌停</div><div class="v"><span class="up">55</span>/<span class="down">12</span></div><div class="s">炸板率偏高</div></div>
+<div class="card"><div class="k">连板高度</div><div class="v">5 板</div><div class="s">电科网安（量子信创）</div></div>
+</div>
+<p><b>市场定性：缩量退潮 + 高位分歧，指数强于个股的极致分化日。</b>上证仅 −0.12% 守住 3635，但深成指 −0.94%、创业板 −1.35%、中证1000 −0.96%，下跌家数 4463 只、红盘率 18%，成交萎缩至 1.42 万亿（10 日均值的 81%），是典型「指数顽强、个股真弱」格局。<b>唯一亮点是科创50 +1.09%</b>，海光信息（主力净流 +10.24 亿）、长鑫科技（+7.71 亿）、中芯国际（+3.33 亿）等国产算力权重逆势吸金。涨跌停 55/12，涨停梯队最高 5 板（电科网安），但高位剧震（华映科技跌停、格尔软件振幅 35%），亏钱效应集中在昨日强势板块的补跌。</p>
+<div id="c1" class="chart"></div>
+<div id="c2" class="chart"></div>
+<p class="note">数据源：腾讯自选股 westock-mcp（指数快照、涨跌分布、市场总览），截至 2026-12-09 收盘。</p>
+</section>
+
+<!-- ============ 二、情绪周期定位 ============ -->
+<section>
+<h2>二、情绪周期定位</h2>
+<p class="lead">框架：量温度 / 识主线 / 测亏钱效应 / 空仓检验（市场状态 + 龙头博弈 + 题材生命周期）。</p>
+<table>
+<tr><th>维度</th><th>观测</th><th>结论</th></tr>
+<tr><td>量温度</td><td>涨停 55 / 跌停 12、红盘率 18%、成交 1.42 万亿（缩量至 10日均 81%）</td><td class="down">温度快速回落至冰点附近，仓位上限 ≤30%</td></tr>
+<tr><td>识主线</td><td>量子信创逆势（电科网安 5 板 + 大唐电信/神州信息/中国长城涨停 / 吉大正元20cm）；国产算力权重吸金；但跟风批量不足、板块内部分化</td><td>主线切换中：旧主线（有色/军工）退潮，新主线（量子信创/算力）首日启动未确认</td></tr>
+<tr><td>测亏钱效应</td><td>华映科技 −10.02% 跌停、四川长虹 −10.02%、华胜天成 −4.23% 且龙虎榜净卖 7.78 亿；昨日涨停的贵金属/工业金属今日普遍收绿</td><td class="down">亏钱效应扩散，追高即套</td></tr>
+<tr><td>判持筹心态</td><td>高位剧震放量（格尔换手 35%、电科换手 21.8%），资金兑现意愿强；场外缩量观望</td><td>持筹不稳，抛压待释放</td></tr>
+<tr><td>空仓检验</td><td>假设空仓，今日舒服买点：二六三放量 2 板（科技低位）、海光信息逆势吸金；但均在普跌日逆势，赢面不足 60%</td><td class="down">退潮日以空仓/轻仓为宜</td></tr>
+</table>
+<p><b>周期结论：退潮期（主跌→冰点）中的新题材试错阶段。</b>指数因权重护盘失真，个股赚钱效应急剧收缩；量能萎缩叠加高位批量补跌，符合「退潮」定义。按纪律：总仓位 ≤30%，只做新主线低位一进二的确认信号，不接高位加速板。</p>
+</section>
+
+<!-- ============ 三、龙头梯队·绝对高位 ============ -->
+<section>
+<h2>三、龙头梯队·绝对高位</h2>
+<table>
+<tr><th>标的</th><th>高度/板型</th><th>属性</th><th>12-09 表现</th><th>次日定位</th></tr>
+<tr><td class="up"><b>电科网安 002268</b></td><td>5 板·换手板（换手21.8%）</td><td>量子科技 + 信创空间板</td><td class="up">+10.02% 收 22.51，龙虎榜净买 4.40 亿（榜首）</td><td>情绪总龙头，能否 6 板是全场风向标；一字缩量防 A 杀，换手不破均价线可续观察</td></tr>
+<tr><td class="up">长虹美菱 000521</td><td>4 板·换手板</td><td>家电 + 四川长虹集团题材</td><td class="up">+10.05% 收 6.68</td><td>高位但集团内四川长虹 −10.02% 跌停，背离警示，仅观察</td></tr>
+<tr><td class="up">新坐标 603040</td><td>3 板</td><td>汽车零件 / 精密件</td><td class="up">+10.00% 收 48.18</td><td>高位加速，缩量防一致转分歧</td></tr>
+<tr><td class="up">会稽山 601579</td><td>3 板·放量（换手19.8%）</td><td>非白酒 / 黄酒</td><td class="up">+9.99% 收 26.64</td><td>消费防御高标，换手充分但白酒板块净流 −4.48 亿转负，防退潮</td></tr>
+<tr><td class="up">西安饮食 000721</td><td>3 板·一字</td><td>酒店餐饮 / 旅游强国</td><td class="up">+10.06% 收 7.55（一字）</td><td>旅游强国「十五五」规划催化，一字缩量，次日防开板分歧</td></tr>
+<tr><td class="down">华映科技 000536</td><td>断板跌停</td><td>消费电子高位</td><td class="down">−10.02% 收 4.04，龙虎榜净卖 1.15 亿</td><td class="down">已 A 杀，绝对回避</td></tr>
+<tr><td class="up">格尔软件 603232</td><td>高位剧震（换手35.5%）</td><td>抗量子密码</td><td class="up">+5.67% 收 23.10，振幅巨大</td><td>巨量博弈，只观察不参与</td></tr>
+</table>
+<p class="note">高位结论：空间板 5 板（电科网安），但华映跌停 + 长虹集团内部分化，高位一致的持续性差。按纪律，中位股（2~4 板非核心）一律高风险区，仅龙头作情绪风向标。</p>
+</section>
+
+<!-- ============ 四、低位试错·绝对低位 ============ -->
+<section>
+<h2>四、低位试错·绝对低位</h2>
+<h3>首板 / 一进二（科技线为主）</h3>
+<table>
+<tr><th>标的</th><th>属性</th><th>12-09 表现</th><th>量价特征</th></tr>
+<tr><td class="up">二六三 002467</td><td>信创 / 通信服务一进二</td><td class="up">+9.98% 收 5.07（2 板）</td><td class="up">放量 3.5 倍过左峰，换手 13.8%，龙虎榜净买 2.15 亿</td></tr>
+<tr><td class="up">大唐电信 600198</td><td>量子科技 / 信创首板</td><td class="up">+9.99% 收 8.26</td><td class="up">龙虎榜净买 1.83 亿，AI 巨头禁令催化</td></tr>
+<tr><td class="up">中国长城 000066</td><td>国产算力 / 信创首板</td><td class="up">+10.02% 收 14.61</td><td class="up">主力净流 +7.55 亿（全市场第 3）</td></tr>
+<tr><td class="up">神州信息 000555</td><td>金融科技 / 信创首板</td><td class="up">+9.99% 收 14.76</td><td class="up">主力净流 +4.84 亿，龙虎榜净买 2.15 亿</td></tr>
+<tr><td class="up">吉大正元 003029 / 飞天诚信 300386</td><td>量子 / 认证 20cm 弹性</td><td class="up">吉大正元涨停；飞天诚信 +19.97%</td><td>计算机设备板块 +1.61% 逆势领涨</td></tr>
+<tr><td class="up">伟创电气 688698 / 电科院 300215 / 同星科技 301252</td><td>20cm 弹性（电机/专业服务/家电零件）</td><td class="up">均 20% 涨停</td><td>分散于小盘题材，持续性待验证</td></tr>
+</table>
+<h3>半导体 / 国产算力补涨</h3>
+<p>科创50 逆势 +1.09%，海光信息（+10.24 亿）、长鑫科技（+7.71 亿）、中芯国际（+3.33 亿）、中科曙光（+4.42 亿）主力资金集中流入。消息面：国产 GPU 将上新 + 出口数据亮眼 + 三星 Q4 存储再提价 20%，算力概念融资客抢筹 14 股过亿。<b>但半导体板块整体主力净流仅 −0.61 亿（5 日 −77.5 亿），属权重吸金、板块未共振</b>，补涨持续性需次日量能确认。</p>
+<p class="disc">低位试错仅为「条件→触发→止损」框架下的观察记录，不构成投资建议。</p>
+</section>
+
+<!-- ============ 五、亏钱效应扫描 ============ -->
+<section>
+<h2>五、亏钱效应扫描</h2>
+<table>
+<tr><th>标的/方向</th><th>12-09 表现</th><th>信号含义</th></tr>
+<tr><td class="down">华映科技 000536</td><td class="down">−10.02% 跌停（高位断板）</td><td>高位补跌确认，昨日强势的消费电子高标 A 杀</td></tr>
+<tr><td class="down">四川长虹 600839</td><td class="down">−10.02% 跌停，龙虎榜净卖 2.62 亿</td><td>集团题材龙头炸板，长虹美菱 4 板背离，题材内部瓦解</td></tr>
+<tr><td class="down">华胜天成 600410</td><td class="down">−4.23%，龙虎榜净卖 7.78 亿（全市场最大）</td><td>前期信创人气股遭机构/游资集中兑现</td></tr>
+<tr><td class="down">黑色家电板块</td><td class="down">−4.35%（跌幅榜首），净流 −10.61 亿</td><td>消费电子/家电链集体退潮</td></tr>
+<tr><td class="down">元件 / 通信设备 / 半导体</td><td class="down">元件 −2.76%（净流 −39.98 亿）、通信设备 −1.99%（−26.17 亿）、半导体 5 日净流 −77.5 亿</td><td>前期算力硬件主线持续失血，反抽即是减仓机会</td></tr>
+<tr><td class="down">贵金属 / 工业金属</td><td class="down">−0.98% / −0.51%，主力净流 −1.84 / −1.67 亿</td><td>12-08 反包主线一日游，双前置转负验证退潮</td></tr>
+</table>
+<p><b>亏钱效应结论：</b>下跌家数 4463 只（占 79.9%），跌停 12 只但高位断板 A 杀集中（华映、四川长虹），说明亏钱效应从「普跌」转向「高位踩踏」。回避一切 3 板以上的加速品种与昨日反包失败板块。</p>
+</section>
+
+<!-- ============ 六、板块轮动与题材时机 ============ -->
+<section>
+<h2>六、板块轮动与题材时机</h2>
+<h3>题材周期阶段表（含消息驱动列）</h3>
+<table>
+<tr><th>题材/板块</th><th>当日涨跌</th><th>周期阶段</th><th>消息驱动（方向 · 来源）</th></tr>
+<tr><td class="up">量子科技 / 抗量子密码</td><td class="up">信创领涨，电科网安 5 板</td><td class="up">启动→发酵首日</td><td class="up">正向·行业级：AI 巨头发布禁令推动量子加密需求（21世纪经济报道 / 东方财富快讯），电科网安 5 连板、大唐电信/吉大正元跟涨</td></tr>
+<tr><td class="up">国产算力 / GPU</td><td class="up">科创50 +1.09%，计算机设备 +1.61%</td><td class="up">启动（权重吸金）</td><td class="up">正向·行业级：国产 GPU 将上新 + 出口数据亮眼，融资客抢筹 14 股过亿（东方财富）；三星 Q4 存储提价 20%</td></tr>
+<tr><td class="up">旅游酒店</td><td class="up">旅游及景区 +1.39%、酒店餐饮 +0.76%</td><td class="up">启动首日</td><td class="up">正向·行业级：旅游强国「十五五」规划明确，西安饮食 3 连板/西藏旅游涨停（东方财富数据中心）</td></tr>
+<tr><td class="up">航海装备 / 油服</td><td class="up">+1.94% / +1.91%</td><td>局部异动</td><td>正向·行业级：油服订单与航海装备景气（板块内海油工程 +5.65%、松发股份 +4.44%）</td></tr>
+<tr><td class="down">贵金属 / 工业金属</td><td class="down">−0.98% / −0.51%</td><td class="down">分歧→退潮</td><td>中性转弱：金价高位震荡，昨日央行购金/钼价催化进入兑现期；板块主力净流双双转负</td></tr>
+<tr><td class="down">元件 / CPO / 通信设备</td><td class="down">−2.76% / −1.99%</td><td class="down">退潮深化</td><td class="down">负向·海外映射：英伟达 B300 服务器传只向美国客户供货、美芯片管制影响扩大（快科技），前期主线持续失血</td></tr>
+<tr><td class="down">白色家电 / 黑色家电</td><td class="down">−1.06% / −4.35%</td><td class="down">高潮后退潮</td><td>负向：家电以旧换新催化兑现，四川长虹跌停带崩集团题材</td></tr>
+</table>
+<p class="note">消息驱动列均来自腾讯自选股新闻接口与快讯的真实事件；无可靠消息源的板块标注为「暂无消息面数据」，本期不编造。</p>
+<div id="c3" class="chart"></div>
+<div id="c4" class="chart"></div>
+</section>
+
+<!-- ============ 七、连板天梯 ============ -->
+<section>
+<h2>七、连板天梯</h2>
+<div id="c5" class="chart"></div>
+<table>
+<tr><th>高度</th><th>家数</th><th>代表标的</th><th>属性</th></tr>
+<tr><td class="up">5 板</td><td>1</td><td>电科网安 002268</td><td>量子科技 / 信创空间板</td></tr>
+<tr><td>4 板</td><td>1</td><td>长虹美菱 000521</td><td>家电集团题材</td></tr>
+<tr><td>3 板</td><td>4</td><td>新坐标 / 会稽山 / 西安饮食 / （华立股份断板）</td><td>精密件 / 黄酒 / 旅游酒店</td></tr>
+<tr><td>2 板</td><td>11</td><td>卧龙新能、诚邦股份、银宝山新、鑫科材料、好当家、欧菲光、奥普光电、二六三、宁波东力、百傲化学等</td><td>分散，无明显梯队主线</td></tr>
+<tr><td>首板</td><td>38</td><td>大唐电信、神州信息、中国长城、吉大正元、飞天诚信等</td><td>信创/量子/算力集中</td></tr>
+</table>
+<p><b>梯队结论：</b>5-4-3-2 板各层均有标的但<b>高度断层、梯队不连续</b>（5→4→3 各仅 1~4 只），2 板 11 只分散无主线，属「高标孤军 + 低位试错」结构。连板晋级率偏低，说明接力意愿弱，宜做低位首板确认而非中位接力。</p>
+</section>
+
+<!-- ============ 八、龙虎榜博弈 ============ -->
+<section>
+<h2>八、龙虎榜博弈</h2>
+<table>
+<tr><th>标的</th><th>净买卖</th><th>解读</th></tr>
+<tr><td class="up">电科网安 002268</td><td class="up">净买 +4.40 亿（榜首）</td><td>5 板空间龙头，游资合力封板，次日看能否换手续板</td></tr>
+<tr><td class="up">神州信息 000555</td><td class="up">净买 +2.15 亿（含两席）</td><td>信创低位首板，机构+游资共振</td></tr>
+<tr><td class="up">大唐电信 600198</td><td class="up">净买 +1.83 亿</td><td>量子概念催化，买盘集中</td></tr>
+<tr><td class="up">中国长城 000066</td><td class="up">净买 +1.78 亿</td><td>国产算力首板，主力净流 +7.55 亿配合</td></tr>
+<tr><td class="up">伟创电气 688698</td><td class="up">净买 +1.35 亿</td><td>20cm 电机弹性，量化资金参与</td></tr>
+<tr><td class="down">华胜天成 600410</td><td class="down">净卖 −7.78 亿（最大）</td><td class="down">前期信创人气股遭集中兑现，警示高位股风险</td></tr>
+<tr><td class="down">四川长虹 600839</td><td class="down">净卖 −2.62 亿</td><td class="down">集团题材龙头跌停出货</td></tr>
+<tr><td class="down">东方海洋 002086</td><td class="down">净卖 −2.29 亿</td><td class="down">水产题材退潮</td></tr>
+</table>
+<p><b>龙虎榜结论：</b>资金明显「弃旧买新」——买入集中于量子信创/国产算力新方向，卖出集中于前期信创人气股（华胜天成）、集团题材（四川长虹）与退潮水产。游资抱团新主线首板，老主线兑现离场，验证了题材切换而非增量进场。</p>
+</section>
+
+<!-- ============ 九、风险评估与仓位纪律 ============ -->
+<section>
+<h2>九、风险评估与仓位纪律</h2>
+<table>
+<tr><th>风险项</th><th>等级</th><th>应对</th></tr>
+<tr><td>退潮延续：下跌 4463 家、红盘率 18%、成交缩至 1.42 万亿</td><td class="down">高</td><td class="down">总仓 ≤30%，无信号则空仓</td></tr>
+<tr><td>高标 A 杀：华映科技、四川长虹跌停，格尔剧震</td><td class="down">高</td><td class="down">3 板以上加速票一律不接力</td></tr>
+<tr><td>新主线未确认：量子信创首日爆发但无板块共振量能</td><td>中</td><td>只做低位一进二的放量确认，不追高开</td></tr>
+<tr><td>外盘扰动：美联储议息 + 英伟达季报 + 美芯片管制扩大</td><td>中</td><td>隔夜消息面变化触发减仓复盘</td></tr>
+<tr><td>量学跟踪池：贵金属组 6 只 5 绿、平均 −1.07%</td><td class="down">中高</td><td class="down">跟踪池整体转观察，仅招金黄金/南山铝业保留观察</td></tr>
+</table>
+<p><b>仓位纪律：</b>退潮日总仓 ≤30%；单一方向 ≤10%；单只浮亏达 −5% 或收盘跌破 5 日线无条件离场；跌停 &gt;40 家或成交缩至 1.4 万亿以下降仓至 ≤20%。</p>
+</section>
+
+<!-- ============ 十、次日操作计划 ============ -->
+<section>
+<h2>十、次日操作计划（次日交易日 2026-12-10 周四）</h2>
+<p><b>总仓位 ≤30%</b>｜定性：退潮日次日，核心是「量子信创新主线能否确认 + 高位是否止跌」，不追一字高标、不接中位加速。</p>
+<h3>① 容量中军回踩低吸（条件→操作→止损）</h3>
+<table>
+<tr><th>标的</th><th>条件</th><th>操作</th><th>止损</th></tr>
+<tr><td>海光信息 688041 / 中芯国际 688981 / 中科曙光 603019</td><td>国产算力板块主力净流连续 2 日为正 + 个股回踩 5 日线不破</td><td>回踩 5 日线小仓试探，不追高开</td><td>收盘破 5 日线或板块净流转负</td></tr>
+<tr><td>中国长城 000066 / 神州信息 000555</td><td>信创板块延续（电科网安不 A 杀）+ 个股换手承接</td><td>分歧回踩低吸，封单不稳不打板</td><td>电科网安跌停或个股破首板收盘价</td></tr>
+<tr><td>招金黄金 000506 / 南山铝业 600219（来自量学跟踪池）</td><td>个股守住 12-09 放量过左峰的收盘价 + 板块净流不再扩大流出</td><td>仅观察，触发确认后小仓</td><td>收盘跌破 12-09 收盘价（15.08 / 4.28）</td></tr>
+</table>
+<h3>② 绝对高位分歧低吸（仅观察，不接力）</h3>
+<p>电科网安 002268（5 板）、长虹美菱 000521（4 板）、新坐标 603040 / 会稽山 601579 / 西安饮食 000721（3 板）——只作情绪风向标：电科若一字缩量防 A 杀，若换手不破均价线可继续观察；华映科技已跌停、四川长虹跌停，高位集团题材一律回避。<b>不买入。</b></p>
+<h3>③ 低位一进二（首板/20cm，单票 ≤3%~5%）</h3>
+<p>信创量子：大唐电信 600198 / 吉大正元 003029 / 飞天诚信 300386 / 二六三 002467；国产算力弹性：长川科技 300604 / 太辰光 300570；机器人：伟创电气 688698 / 瑞迪智驱 301596。<b>仅在</b>分时弱转强 + 放量过左峰 + 板块净流为正时小仓；电科网安断板或量子高标批量炸板 → 整体停用。</p>
+<h3>④ 回避 / 风险区（不碰）</h3>
+<p>上海洗霸 603200、锦龙股份 000712、大业股份 603278、海洋王 002724、润建股份 002929、华映科技 000536、四川长虹 600839、华胜天成 600410、ST 股；元件/CPO/通信设备（净流持续大幅为负）、白色家电/黑色家电（退潮）、贵金属/工业金属（双前置转负，仅观察不新开）。</p>
+<h3>次日开盘关注清单（退潮信号 = 减仓动作）</h3>
+<ul>
+<li>① 电科网安能否换手续板、华映/四川长虹是否继续跌停——高位批量 A 杀 = 减仓；</li>
+<li>② 量子信创能否连续第二日净流为正、大唐电信/二六三能否守住涨停——新主线断板 = 不参与；</li>
+<li>③ 国产算力（海光/长鑫/中芯）主力净流能否延续，科创50 能否连续红盘——权重熄火 = 降仓；</li>
+<li>④ 跌停家数能否维持 &lt;30、成交能否守住 1.4 万亿——跌停扩大且继续缩量则降仓至 ≤20%；</li>
+<li>⑤ 量学跟踪池 2 只触发标的（来自量学跟踪池，仅观察）：招金黄金 000506、南山铝业 600219——跌破 12-09 收盘价则转观察，不新增买入。</li>
+</ul>
+<p class="disc">以上为「条件→操作→止损」框架的观察计划，不构成投资建议。市场有风险，决策需谨慎。</p>
+</section>
+
+<!-- ============ 十一、潜伏埋伏方向 ============ -->
+<section>
+<h2>十一、潜伏埋伏方向（基于「10日内启动/发酵/分歧 + 未高潮」选股法）</h2>
+<p class="lead"><b>筛选流程：</b>① 扫描最近 5 份复盘（12-02~12-08）「六、板块轮动」及板块指数近 10 日走势 → 候选池；② 用腾讯自选股板块资金历史接口统计 <b>12-07 / 12-08 / 12-09 三个交易日主力净流累计</b>，按 2026-12-08 四条硬过滤逐项剔除；③ 通过者按「人均资金密度 = 3 日净流入 ÷ 成分股数（亿元/只）」降序取前 2~3 个板块；总市值接口未稳定返回，<b>市值密度数据不可用，仅按人均密度排序</b>。只输出板块，个股交给启动前打分模型统一选出。</p>
+<h3>候选池扫描（近 10 个交易日有启动 / 发酵 / 分歧动作）</h3>
+<p class="note">候选池：贵金属、工业金属/算力金属、白酒/饮料乳品、酒店餐饮/旅游及景区、航海装备/油服工程、半导体/通信设备/元件、国产算力/信创量子、电网设备、房地产开发、个护用品/化妆品、军工航天、机器人/通用设备。样本为最近 5 份报告，覆盖近 10 个交易日。</p>
+<h3>四条硬过滤结果（板块级真实资金，单位亿元）</h3>
+<table>
+<tr><th>板块</th><th>① 近 3 日主力净流累计</th><th>② 消息驱动级别</th><th>③ 启动结构</th><th>④ 未大规模高潮</th><th>结论</th></tr>
+<tr><td><b>贵金属</b></td><td class="up">+3.66 +12.65 −1.84 = <b>+14.47 亿</b>｜11 只｜人均 <b>1.32 亿/只（第 1）</b></td><td class="up">行业级：央行连续增持 + 金价高位 + 机构目标价上修</td><td class="up">12-08 启动日 11/11 全红，山金/中金/西部同步放量</td><td class="up">板块小幅分歧回调，无批量跌停，处分歧中段</td><td class="up"><b>入选 P0</b></td></tr>
+<tr><td><b>工业金属·算力金属</b></td><td class="up">+1.83 +20.60 −1.67 = <b>+20.76 亿</b>｜59 只｜人均 <b>0.35 亿/只（第 2）</b></td><td class="up">行业级：钼价年内涨近五成 + 算力金属海外订单排产</td><td class="up">12-08 启动日 58/59 上涨，紫金/洛钼/云铝同步放量</td><td class="up">无涨停潮，12-09 缩量分歧</td><td class="up"><b>入选 P1</b></td></tr>
+<tr><td><b>旅游酒店（酒店餐饮+景区）</b></td><td class="up">酒店 +1.15+0.91+0.43=<b>+2.49 亿</b>（9 只，人均 <b>0.28 亿/只，第 3</b>）；景区 +0.85+0.09+1.68=+2.62 亿（25 只，人均 0.10 亿/只）</td><td class="up">行业级：旅游强国「十五五」规划明确，多股业绩有望高增长</td><td class="up">西安饮食 3 连板 + 西藏旅游涨停，板块联动启动首日</td><td class="up">仅西安饮食 1 只 3 板，未批量连板</td><td class="up"><b>入选 P2</b></td></tr>
+<tr><td>半导体 / 通信设备 / 元件</td><td class="down">半导体 −77.69+102.22−0.61=+23.92 亿（正）但通信设备 5日 −208 亿、元件 5日 −241 亿</td><td>负向：美芯片管制扩大、英伟达 B300 供货限制</td><td class="down">板块普跌、仅权重吸金，结构分化</td><td class="down">前期已高潮后退潮</td><td class="down">剔除（②负向 + ③结构离散 + 已退潮）</td></tr>
+<tr><td>白酒 / 饮料乳品</td><td class="down">白酒 +15.88−8.57−4.48=+2.83 亿（正但转弱）</td><td class="down">茅台分红催化进入兑现分歧</td><td class="down">当日 4/19 上涨，结构松散</td><td class="down">前期涨停潮后转弱</td><td class="down">剔除（消息兑现 + 结构松散）</td></tr>
+<tr><td>航海装备 / 油服工程</td><td class="down">航海 −1.16+2.37+1.08=+2.29 亿（正）；油服 +0.03−0.46−0.10=−0.53 亿（负）</td><td>行业级但偏事件驱动（订单/景气）</td><td class="down">个股独走（海油工程/松发股份），板块联动弱</td><td>无高潮</td><td class="down">剔除（油服资金负 + ③启动结构松散）</td></tr>
+<tr><td>电网设备 / 房地产开发 / 个护用品</td><td class="down">电网 −2.26+2.13+1.10=+0.97 亿（人均 0.008）；地产 −1.57+2.70+1.84=+2.97 亿（人均 0.036）；个护 +3.26+1.72+1.91=+6.89 亿（人均 0.53，但为防御Individual）</td><td class="down">无新增独立行业级催化</td><td class="down">结构松散、无独立领涨</td><td>无高潮</td><td class="down">剔除（②消息非独立行业级 / 人均密度低）</td></tr>
+<tr><td>军工航天 / 机器人通用设备</td><td class="down">军工资金 3 日累计为负；通用设备 −5.16 亿当日</td><td class="up">行业级（航展/物理AI）</td><td class="down">12-08 冲高后 12-09 集体回落</td><td class="down">一日游后分歧</td><td class="down">剔除（①资金累计负 + 已分歧退潮）</td></tr>
+</table>
+<div id="c6" class="chart"></div>
+<h3>入选板块框架（只选板块，不列个股）</h3>
+<ul>
+<li><b>贵金属（P0）</b>：10 日轨迹 = 12-04 启动（+4.22%）→ 12-07 发酵（+2.61%）→ 12-08 加速（+6.52%）→ 12-09 分歧回调（−0.98%、净流 −1.84 亿）；四条依据见上表，人均密度 1.32 亿/只列候选池第 1。板块前提=金价维持强势 + 3 日净流保持为正 → 触发条件=分歧缩量后放量过左峰的换手确认 → 离场条件=净流连续 2 日转负或高标批量破位。预期催化时间窗：央行购金数据 + 海外宏观 + 机构金价目标（未来 1~2 周）。</li>
+<li><b>工业金属·算力金属（P1）</b>：10 日轨迹 = 12-04 分歧回撤 → 12-07 缩量整理 → 12-08 启动（+2.98%、+20.60 亿）→ 12-09 缩量分歧（−0.51%）；人均密度 0.35 亿/只列第 2，3 日累计 +20.76 亿。板块前提=铜铝/钼价催化延续 + 3 日净流不转负 → 触发条件=放量过左峰 + 龙头无异动停牌 → 离场条件=3 日净流重新转负。预期催化时间窗：海外订单排产数据 + 钼/铜价格中枢上移（未来 1~2 周）。</li>
+<li><b>旅游酒店（P2）</b>：10 日轨迹 = 12-08 政策预期发酵 → 12-09 启动首日（旅游及景区 +1.39%、酒店餐饮 +0.76%，西安饮食 3 板/西藏旅游涨停）；酒店餐饮人均密度 0.28 亿/只列第 3，3 日累计 +2.49 亿。板块前提=「十五五」旅游强国规划催化延续 + 板块净流保持为正 → 触发条件=西安饮食不 A 杀 + 跟风股放量跟随 → 离场条件=高标断板或 3 日净流转负。预期催化时间窗：规划细则落地 + 元旦出行数据（未来 1~3 周）。</li>
+</ul>
+<p class="disc">以上为基于量价与轮动规律的观察，不构成投资建议。个股层面已交由「启动前打分模型」统一选出，详见当日量学全成分表。</p>
+</section>
+
+<footer>
+<p>数据后端：腾讯自选股 westock-mcp（指数 / 板块 / 板块历史资金 / 个股资金 / 连板 / 龙虎榜 / 新闻 / 日线均为真实数据）｜数据截至 2026-12-09 收盘</p>
+<p class="disc">以上分析基于公开数据，不构成投资建议。市场有风险，决策需谨慎。</p>
+</footer>
+</div>
+<script>
+var C_UP='#e63946',C_DOWN='#2d6a4f';
+function mk(id,opt){var el=document.getElementById(id);if(!el||typeof echarts==='undefined')return;var c=echarts.init(el);c.setOption(opt);window.addEventListener('resize',function(){c.resize();});}
+var idx=['上证指数','深证成指','创业板指','科创50','上证50','沪深300','中证1000','中证500','中证红利','北证50'];
+var chg=[-0.12,-0.94,-1.35,1.09,0.12,-0.45,-0.96,-0.45,-0.43,-1.20];
+mk('c1',{title:{text:'主要指数涨跌幅（%）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:58,right:20,bottom:60,top:40},xAxis:{type:'category',data:idx,axisLabel:{rotate:35,fontSize:10}},yAxis:{type:'value',axisLabel:{formatter:'{value}%'}},series:[{type:'bar',data:chg.map(function(v){return {value:v,itemStyle:{color:v>=0?C_UP:C_DOWN}};}),label:{show:true,position:'top',formatter:function(p){return p.value+'%';},fontSize:10}}]});
+var wd=['上涨1024','平盘96','下跌4463'];
+mk('c2',{title:{text:'市场宽度（涨跌家数）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'item'},series:[{type:'pie',radius:['38%','66%'],center:['50%','55%'],data:[{value:1024,name:'上涨',itemStyle:{color:C_UP}},{value:96,name:'平盘',itemStyle:{color:'#94a3b8'}},{value:4463,name:'下跌',itemStyle:{color:C_DOWN}}],label:{formatter:'{b} {c}家',fontSize:11}}]});
+var fn=['海光信息','长鑫科技','中国长城','平潭发展','神州信息','中科曙光','宁波东力','慧博云通','大唐电信','欧菲光'];
+var fv=[10.24,7.71,7.55,5.35,4.84,4.42,4.35,3.73,3.71,3.59];
+mk('c3',{title:{text:'个股主力净流入 Top10（亿元）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:88,right:22,bottom:30,top:40},xAxis:{type:'value'},yAxis:{type:'category',data:fn.slice().reverse(),axisLabel:{fontSize:11}},series:[{type:'bar',data:fv.slice().reverse().map(function(v){return {value:v,itemStyle:{color:C_UP}};}),label:{show:true,position:'right',formatter:'{value}',fontSize:10}}]});
+var bn=['航海装备','油服工程','计算机设备','家电零部件','旅游及景区','电机','半导体','白酒','黑色家电','元件'];
+var bp=[1.94,1.91,1.61,1.40,1.39,1.22,0.34,0.78,-4.35,-2.76];
+mk('c4',{title:{text:'板块涨跌幅代表（%）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:82,right:24,bottom:30,top:40},xAxis:{type:'value',axisLabel:{formatter:'{value}%'}},yAxis:{type:'category',data:bn.slice().reverse(),axisLabel:{fontSize:11}},series:[{type:'bar',data:bp.slice().reverse().map(function(v){return {value:v,itemStyle:{color:v>=0?C_UP:C_DOWN}};}),label:{show:true,position:'right',formatter:'{value}%',fontSize:10}}]});
+var lv=['首板','2板','3板','4板','5板'],lc=[38,11,4,1,1];
+mk('c5',{title:{text:'连板高度分布（家）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:50,right:20,bottom:40,top:40},xAxis:{type:'category',data:lv},yAxis:{type:'value'},series:[{type:'bar',data:lc.map(function(v){return {value:v,itemStyle:{color:C_UP}};}),label:{show:true,position:'top',fontSize:11}}]});
+var dn=['贵金属','工业金属','旅游酒店'];
+var dd=[1.32,0.35,0.28];
+mk('c6',{title:{text:'入选板块人均资金密度（亿元/只，近3日）',left:'center',textStyle:{fontSize:14}},tooltip:{trigger:'axis'},grid:{left:70,right:24,bottom:36,top:40},xAxis:{type:'value'},yAxis:{type:'category',data:dn.slice().reverse(),axisLabel:{fontSize:11}},series:[{type:'bar',data:dd.slice().reverse().map(function(v){return {value:v,itemStyle:{color:C_UP}};}),label:{show:true,position:'right',formatter:'{value}',fontSize:11}}]});
+</script>
+</body>
+</html>
