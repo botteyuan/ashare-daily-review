@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股短线博弈复盘 — 2026-12-25（次日计划 12-28）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{--up:#e63946;--down:#2d6a4f;--bg:#f7f8fa;--card:#fff;--ink:#1f2733;--mut:#667085;--line:#e5e8ee;--accent:#1d4ed8;--warn:#b45309;--warnbg:#fffbeb;--okbg:#ecfdf5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 60px}
+header{background:linear-gradient(120deg,#16233a,#243b5e);color:#fff;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+header h1{margin:0;font-size:28px;letter-spacing:1px}header .sub{margin-top:8px;color:#cbd5e1;font-size:13px}
+.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;margin-right:8px}
+.b-ok{background:rgba(45,106,79,.25);color:#a7f3d0;border:1px solid rgba(167,243,208,.4)}
+.b-info{background:rgba(255,255,255,.12);color:#e2e8f0;border:1px solid rgba(226,232,240,.3)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 12px;padding-left:11px;border-left:4px solid var(--accent);line-height:1.3}
+h3{font-size:15px;margin:16px 0 8px;color:#243b5e}
+p{margin:8px 0}.lead{color:#374151}.mut{color:var(--mut);font-size:12px}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fcfcfd}
+.card .n{font-size:12px;color:var(--mut)}.card .v{font-size:20px;font-weight:700;margin:2px 0}.card .d{font-size:11px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:12.5px}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:#f1f4f9;color:#334155;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fafbfd}
+.chart{width:100%;height:290px;margin:10px 0 4px}
+.box{background:#f8fafc;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;margin:10px 0}
+.warnbox{background:var(--warnbg);border:1px solid #fde68a;border-left:3px solid var(--warn);border-radius:8px;padding:10px 14px;margin:10px 0}
+.okbox{background:var(--okbg);border:1px solid #a7f3d0;border-left:3px solid var(--down);border-radius:8px;padding:10px 14px;margin:10px 0}
+ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:18px 0}
+code{background:#eef2f7;padding:1px 5px;border-radius:4px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>A股短线博弈复盘</h1>
+<div class="sub">复盘日 2026-12-25（周五） ｜ 次日计划日 2026-12-28（周一） ｜ 数据后端：腾讯自选股 westock-mcp</div>
+<div style="margin-top:12px">
+<span class="badge b-ok">量学表数据已真实更新至 2026-12-25（无红标）</span>
+<span class="badge b-info">放量普跌退潮 · 大金融/资源防御 · 机器人与算力链杀跌</span>
+</div>
+</header>
+
+<!-- 开篇回顾 1 -->
+<section>
+<h2>附：前一日计划总结复盘（基准 2026-12-24 计划 → 2026-12-25 实际）</h2>
+<p class="lead">前一日报告「十、次日操作计划」中可执行标的为 <b>①容量中军 7 条 + ③低位一进二 9 条 = 16 条</b>（②高位 7 只仅观察不计分母；导入 txt 共 23 只，④回避区全剔除）。目标交易日 = 2026-12-25。逐条按腾讯自选股真实收盘、量比与板块资金判定：</p>
+<table><thead><tr><th>组别</th><th>计划标的</th><th>条件</th><th>12-25 实际行情</th><th>归类</th><th>结论</th></tr></thead><tbody>
+<tr><td>① 中军</td><td>三花智控002050 / 万向钱潮000559 / 双环传动002472（机器人执行器·汽零）</td><td>汽零3日净流为正+次日不转负+回踩5日线不破</td><td>汽零今日 <span class="down">-2.93%</span>、净流 <span class="down">-25.04亿</span> 转负（3日累计 <span class="down">-10.24亿</span>）；三花 <span class="down">-1.86%</span>、万向 <span class="down">-6.81%</span>、双环 <span class="down">-0.70%</span></td><td>条件未触发(应空仓)</td><td>规避正确：3只全绿，避开万向 -6.81%</td></tr>
+<tr><td>① 中军</td><td>中际旭创300308 / 立讯精密002475（算力/消费电子修复）</td><td>通信设备/消费电子净流连续2日为正+站上5日线</td><td>通信设备 <span class="down">-43.04亿</span>、消费电子 <span class="down">-30.28亿</span>；中际 <span class="down">-4.20%</span> 收361.74创年内新低、立讯 <span class="down">-3.03%</span></td><td>条件未触发(应空仓)</td><td>规避正确：旧算力链二次杀跌</td></tr>
+<tr><td>① 中军</td><td>杭州银行600926 / 上海银行601229（城商行·稳市红利）</td><td>城商行3日净流为正（+2.74亿）+MLF落地+回踩不破</td><td>城商行今日 <span class="down">-1.64亿</span>、3日累计 <span class="down">-3.61亿</span>；杭州 <span class="down">-0.82%</span>（收18.11破5日线17.95上方但止损前置已破）、上海 <span class="up">+0.81%</span>（收8.73守5日线8.574）</td><td>条件未触发(应空仓)</td><td>前置破坏正确空仓；上海银行逆势收红属防御延续</td></tr>
+<tr><td>② 高位</td><td>粤宏远A000573 / 广东鸿图002101 / 东方海洋002086 / 德豪润达002005 / 东信和平002017 / 恒宝股份002104 / 合富中国603122</td><td>仅观察不接力，断板即离场</td><td>广东鸿图 <span class="up">+10.01%</span> 4板一字、恒宝股份 <span class="up">+9.99%</span> 3板（换手25.66%、量比2.41）；粤宏远A <span class="down">-2.17%</span>（盘中6.62触跌停、换手35.52%）、东方海洋 <span class="down">-7.23%</span>、合富中国 <span class="down">-0.50%</span>（触板回落）；德豪润达 <span class="up">+2.50%</span>、东信和平 <span class="up">+0.57%</span>（均触板回落）</td><td>仅观察</td><td>观察正确：粤宏远A A杀验证退潮，高位分化剧烈</td></tr>
+<tr><td>③ 低位</td><td>宁波东力002164 / 光洋股份002708 / 秦川机床000837 / 雷赛智能002979 / 柯力传感603662 / 模塑科技000700 / 银轮股份002126 / 奥飞娱乐002292 / 科森科技603626</td><td>弱转强+放量过左峰+板块3日净流为正；粤宏远A A杀或跌停≥40整体停用</td><td>跌停 <b>94≥40</b> 且粤宏远A 盘中触跌停 → 整体停用；9只均值约 <span class="down">-2.45%</span>：宁波东力 <span class="down">-5.37%</span>、光洋 <span class="down">-5.15%</span>、柯力 <span class="down">-4.18%</span>、科森 <span class="down">-5.46%</span>、奥飞 <span class="down">-3.87%</span>、雷赛 <span class="down">-2.32%</span>、银轮 <span class="down">-1.69%</span>、模塑 <span class="up">+0.51%</span>、秦川机床 <span class="up">+6.92%</span>（放量3.39、盘中触涨停13.67）</td><td>条件未触发(应空仓)</td><td>停用开关有效规避8只下跌；秦川机床属漏接</td></tr>
+</tbody></table>
+<div class="box"><b>当日计划命中率：严格触发有效 0 条 / 可执行 16 条 = 0.00%。</b>接错 0、止损被打 0；硬前置「板块净流转负整组停用」与「跌停≥40 / 粤宏远A A杀整体停用」在退潮普跌日全部正确触发空仓，合计规避 14 只下跌标的（含万向 -6.81%、东方海洋 -7.23%、中际 -4.20%、科森 -5.46%、宁波东力 -5.37%）。<br><b>误判/漏接：</b>秦川机床000837 在汽零资金大幅转负下仍逆势放量 <span class="up">+6.92%</span>（盘中触板），属停用开关误伤；恒宝股份002104 由 2 板一字转 3 板换手 <span class="up">+9.99%</span>，按②组仅观察属「纪律内赚不到」。</div>
+<p><b>3 条可改进点：</b></p><ul>
+<li>①「跌停≥40 或空间锚 A 杀 → ③组整体停用」在系统性退潮日有效，但对秦川机床这类「个股量比≥3 + 盘中触板 + 逆势主力净流入前列（+2.83亿）」的独立强势首板，应增设只读豁免观察位，不并入买入分母。</li>
+<li>② 前日潜伏三方向（保险/房地产服务/城商行）今日净流全部为负且地产服务 <span class="down">-3.88%</span>，但新主线个护/白电/网安未进入 12-24 计划；需在资金密度排序中提前纳入「连续多日净流正、价格分歧」的潜伏候选（个护用品近12日持续净流正）。</li>
+<li>③ ①组中军条件仍为「3日净流为正+当日不转负」双确认，普跌日天然难以触发；建议把「板块当日净流出超过近3日累计流入」写成显式一票否决，减少重复判定，并保留上海银行类防御中军单独分组。</li>
+</ul>
+</section>
+
+<!-- 开篇回顾 2 -->
+<section>
+<h2>附二：量学入选个股跟踪复盘（基准 2026-12-24）</h2>
+<p class="lead">基准表 = <code>量学选股_潜伏板块全成分_20261224.html</code>（数据截至 2026-12-24，无红标），入选 12 只；跟踪窗口 = 2026-12-25 单日，基准日距复盘日 1 个交易日（未超 10 日）。逐只按表内「收盘 / 止损参考 / 触发动作」与 fwrow 四段，用腾讯自选股真实日线判定。</p>
+<table><thead><tr><th>潜伏方向</th><th>代码·名称</th><th>基准收盘</th><th>止损参考</th><th>12-25 收盘(高/低)</th><th>累计涨跌</th><th>最大回撤*</th><th>5日线/量比</th><th>归类与依据</th><th>后续处理</th></tr></thead><tbody>
+<tr><td>保险/长钱长投</td><td>601336 新华保险</td><td>51.66</td><td>51.21</td><td>52.28（52.60/51.58）</td><td class="up">+1.20%</td><td>1.94%</td><td>守住（52.062）· 2.05</td><td>① 触发动作已现且未破位：放量2.05过左峰52.43、阳盖阴，未破止损；但保险净流连续2日负、板块前提破坏需降权</td><td>继续跟踪（降权观察）</td></tr>
+<tr><td>房地产服务/地产链</td><td>300917 特发服务</td><td>24.05</td><td>23.15</td><td>22.89（24.04/22.50）</td><td class="down">-4.82%</td><td>6.44%</td><td>跌破（23.960）· 0.76</td><td>③ 触发止损或离场条件：收盘22.89破止损23.15，缩量收阴，板块-3.88%</td><td>已离场剔除</td></tr>
+<tr><td>房地产服务/地产链</td><td>000560 我爱我家</td><td>2.74</td><td>2.72</td><td>2.62（2.74/2.54）</td><td class="down">-4.38%</td><td>7.30%</td><td>跌破（2.724）· 0.77</td><td>③ 触发止损或离场条件：收盘2.62破止损2.72，破5日线</td><td>已离场剔除</td></tr>
+<tr><td>房地产服务/地产链</td><td>001914 招商积余</td><td>8.88</td><td>8.80</td><td>8.94（9.03/8.90）</td><td class="up">+0.68%</td><td>1.44%</td><td>守住（8.850）· 0.49</td><td>② 条件未触发：地量小阳、量比0.49，未放量过左峰，未破止损</td><td>转观察</td></tr>
+<tr><td>房地产服务/地产链</td><td>002968 新大正</td><td>8.52</td><td>8.24</td><td>8.14（8.52/8.09）</td><td class="down">-4.46%</td><td>5.05%</td><td>跌破（8.436）· 0.45</td><td>③ 触发止损或离场条件：收盘8.14破止损8.24，破5日线</td><td>已离场剔除</td></tr>
+<tr><td>房地产服务/地产链</td><td>603506 南都物业</td><td>9.74</td><td>9.65</td><td>9.33（9.74/9.32）</td><td class="down">-4.21%</td><td>4.31%</td><td>跌破（9.794）· 1.02</td><td>③ 触发止损或离场条件：收盘9.33破止损9.65，破5日线</td><td>已离场剔除</td></tr>
+<tr><td>城商行/银行红利</td><td>601229 上海银行</td><td>8.66</td><td>8.51</td><td>8.73（8.76/8.63）</td><td class="up">+0.81%</td><td>1.48%</td><td>守住（8.574）· 0.96</td><td>② 条件未触发：价升破左峰8.69但量未放大（0.96），未见接力小双阳放量确认</td><td>转观察</td></tr>
+<tr><td>城商行/银行红利</td><td>600926 杭州银行</td><td>18.26</td><td>17.88</td><td>18.11（18.29/18.11）</td><td class="down">-0.82%</td><td>0.98%</td><td>守住（17.950）· 0.76</td><td>② 条件未触发：缩量小阴，未破止损，无触发动作</td><td>转观察</td></tr>
+<tr><td>城商行/银行红利</td><td>601009 南京银行</td><td>13.04</td><td>12.94</td><td>13.06（13.16/12.98）</td><td class="up">+0.15%</td><td>1.37%</td><td>守住（12.952）· 0.77</td><td>② 条件未触发：缩量小阳，未放量确认，未破止损</td><td>转观察</td></tr>
+<tr><td>城商行/银行红利</td><td>001227 兰州银行</td><td>2.04</td><td>2.03</td><td>2.05（2.06/2.03）</td><td class="up">+0.49%</td><td>1.46%</td><td>贴线（2.050）· 1.10</td><td>② 条件未触发：小幅收红贴5日线，未放量过左峰</td><td>转观察</td></tr>
+<tr><td>城商行/银行红利</td><td>601187 厦门银行</td><td>6.34</td><td>6.28</td><td>6.33（6.39/6.32）</td><td class="down">-0.16%</td><td>1.10%</td><td>守住（6.292）· 0.79</td><td>② 条件未触发：缩量横盘，无触发动作</td><td>转观察</td></tr>
+<tr><td>城商行/银行红利</td><td>601997 贵阳银行</td><td>5.87</td><td>5.83</td><td>5.88（5.92/5.86）</td><td class="up">+0.17%</td><td>1.01%</td><td>守住（5.876）· 0.67</td><td>② 条件未触发：缩量小阳，无触发动作</td><td>转观察</td></tr>
+</tbody></table>
+<p class="mut">* 最大回撤按窗口内 max(基准收盘, 期间最高) → 期间最低计算；本窗口仅 12-25 一日，无涨停/连板发生。三方向 fwrow 均含「板块净流转负」离场前提，12-25 保险Ⅱ(-1.04亿，连续2日负)、房地产服务(-0.30亿，连续2日负)、城商行Ⅱ(-1.64亿，连续3日负) 全部为负，故 12 只整体附加「板块前提破坏、降权观察」警示；分类仍沿用以「收盘破止损 / 触发动作」为主的逐只口径。</p>
+<div class="box"><b>汇总：</b>有效（①触发动作已现且未破位）<b>1 只</b> / 跟踪总数 12 只（新华保险601336）；条件未触发（②观察）7 只；触发止损或离场（③）4 只（特发服务300917、我爱我家000560、新大正002968、南都物业603506，全部属房地产服务）；误判 0。平均累计 <span class="down">-1.28%</span>（绿，5 红 7 绿）。按潜伏方向分组：保险/长钱长投 <span class="up">+1.20%</span> ＞ 城商行/银行红利 <span class="up">+0.11%</span> ＞ 房地产服务/地产链 <span class="down">-3.44%</span>。</div>
+<p><b>3 条量学参数可改进点：</b></p><ul>
+<li>① 打分模型仍缺「板块净流连续 2 日为负整组不入选」前置闸门：本次三方向全部连续净流负，房地产服务 5 只中 4 只破止损、均跌 -3.44%，闸门应直接前置到方向层。</li>
+<li>② 4 只止损均为「收盘破止损参考 + 破 5 日线」共振，参考价距收盘仅 0.9%~3.7%，普跌日易批量扫损；可将止损参考下移 0.5% 或改为「连续 2 日收盘破位」确认。</li>
+<li>③ 房地产服务入选 5 只、城商行入选 6 只，但在板块资金转负背景下仍满额入选；建议按方向近 3 日净流对「每方向 Top6」名额做降权（负流方向最多 3 只），避免单日系统性回撤集中。</li>
+</ul>
+<p class="mut">以上跟踪复盘仅用「条件→触发→离场」框架，<b>不构成投资建议</b>。本期 ① 类新华保险601336（来自量学跟踪池）一并列入「十、次日操作计划」的次日开盘关注清单作观察；不因此新增买入建议，也不改动次日导入 txt 内容。</p>
+</section>
+
+<!-- 一 -->
+<section>
+<h2>一、大盘概览</h2>
+<p class="lead">定性：<b>放量普跌退潮 · 大金融/战略资源防御 · 人形机器人与算力硬件全线杀跌</b>。沪指 <span class="down">-0.72%</span> 收 3557.74（盘中低 3555.59，逼近 52 周低点 3455.04），深成 <span class="down">-1.60%</span>、创业板 <span class="down">-2.18%</span>、科创50 <span class="down">-2.25%</span>、北证50 <span class="down">-3.47%</span>；上证50 <span class="down">-0.27%</span>、中证红利 <span class="up">+0.36%</span> 为唯一收红宽基，权重防御明显占优。两市成交 <b>1.2265 万亿</b>，较昨日 <span class="up">放量 282 亿</span>（10 日均 13958 亿的 87.87%）；涨 735 / 跌 4788 / 平 62，红盘率 <b>13.00%</b>；涨停 <b>29</b> / 跌停 <b>94</b>（跌停大幅反超），连板最高 4 板广东鸿图（一字，非 ST）。个股主力净流入前列：N羲禾+28.87亿（新股）、盛和资源+7.60亿、启明星辰+6.95亿、中芯国际+5.06亿；行业口径半导体 <span class="down">-77.03亿</span>、通信设备 <span class="down">-43.04亿</span>、消费电子 <span class="down">-30.28亿</span>、汽零 <span class="down">-25.04亿</span> 领流出，小金属 <span class="up">+9.43亿</span>、软件开发 <span class="up">+9.14亿</span>、电池 <span class="up">+5.53亿</span> 逆势承接。</p>
+<div class="cards">
+<div class="card"><div class="n">上证指数</div><div class="v down">3557.74</div><div class="d down">-0.72% · 失守3580</div></div>
+<div class="card"><div class="n">深证成指</div><div class="v down">10310.05</div><div class="d down">-1.60%</div></div>
+<div class="card"><div class="n">创业板指</div><div class="v down">2189.33</div><div class="d down">-2.18% · 逼近52周低</div></div>
+<div class="card"><div class="n">科创50</div><div class="v down">1234.62</div><div class="d down">-2.25%</div></div>
+<div class="card"><div class="n">北证50</div><div class="v down">768.51</div><div class="d down">-3.47%</div></div>
+<div class="card"><div class="n">中证红利</div><div class="v up">5581.91</div><div class="d up">+0.36% · 唯一红</div></div>
+<div class="card"><div class="n">涨停 / 跌停</div><div class="v"><span class="up">29</span> / <span class="down">94</span></div><div class="d">红盘率 13.00%</div></div>
+<div class="card"><div class="n">两市成交</div><div class="v">1.2265万亿</div><div class="d">较昨放量 282 亿</div></div>
+</div>
+<div id="c1" class="chart"></div>
+</section>
+
+<!-- 二 -->
+<section>
+<h2>二、情绪周期定位</h2>
+<table><thead><tr><th>维度</th><th>真实数据</th><th>定位判断</th></tr></thead><tbody>
+<tr><td>量温度</td><td>涨停 29（昨 66）、跌停 94（昨 updown 11 / changedist 31）、红盘率 13%、成交放量 282 亿至 1.2265 万亿（10日均 87.87%）</td><td><b>退潮→主跌段</b>：放量下跌、涨跌停比 0.31，温度骤降至冰点区</td></tr>
+<tr><td>识主线</td><td>大金融（国有大行+1.47%全红、保险+1.38%全红、证券+0.61%）+ 小金属+0.71%（盛和资源涨停）+ 网安信创（软件开发38/130涨、涨停6只）；机器人/算力链批量重挫</td><td>进攻主线断档，资金退守「稳市政策 + 资源重估 + 安全事件」三条防御/独立逻辑，缺容量共振</td></tr>
+<tr><td>测亏钱效应</td><td>跌停 94、跌超7% 365只、跌5~7% 866只；万向 -6.81%、东方海洋 -7.23%、九安医疗 -10.00%、华东重机 -10.02%、中际旭创 -4.20% 创年内新低</td><td>亏钱效应全面扩散，昨日机器人/汽零接力者单日浮亏 3%~7%</td></tr>
+<tr><td>空仓检验</td><td>假设空仓，今日仅大金融/个护等防御标的具备守线条件，但52只涨停中 20 只首板、9 只连板，且跌停 94 远超涨停</td><td>赢面不足 60%，<b>次日总仓上限 ≤20%</b>，先等跌停收敛至 40 以下再谈进攻</td></tr>
+</tbody></table>
+<div class="warnbox"><b>周期结论：</b>12-24 地量修复仅维持一日，12-25 在「机器人链集体兑现 + 算力硬件二次杀跌」下转入<b>退潮主跌</b>。空间锚粤宏远A 盘中触跌停后回拉收 -2.17%，换手 35.52%，情绪锚松动；唯一持续性方向是稳市政策下的大金融与行业级催化独立演绎的网安/稀土。</div>
+</section>
+
+<!-- 三 -->
+<section>
+<h2>三、龙头梯队·绝对高位</h2>
+<table><thead><tr><th>定位</th><th>标的</th><th>属性</th><th>板型 / 量能</th><th>次日定位</th></tr></thead><tbody>
+<tr><td>空间板（4板）</td><td>广东鸿图002101</td><td>汽车零部件/压铸（非ST最高板）</td><td>一字板 +10.01%，收10.66，量比0.86、换手2.21%，缩量一字</td><td>全市场高度锚；缩量一字接力风险高，只观察是否开板承接，不追</td></tr>
+<tr><td>3板</td><td>恒宝股份002104</td><td>通信设备/数字货币+网安属性</td><td>换手板 +9.99%，收13.43，换手25.66%、量比2.41，盘中最低12.78</td><td>高位分歧换手锚；断板或大幅低开视为高位退潮确认</td></tr>
+<tr><td>3板</td><td>爱丽家居603221</td><td>家居用品</td><td>涨停 +10.02%，龙虎榜净卖 -0.27亿，高位分歧</td><td>非主线独苗，只观察</td></tr>
+<tr><td>2板集群</td><td>大庆华科000985 / 中化装备600579 / 天融信002212 / 三峡新材600293 / ST海王000078 / ST如意002193</td><td>炼化/专用设备/网安/玻璃/ST</td><td>天融信2板放量与网安板块共振，龙虎榜两席位合计净买约3.97亿；大庆华科2板净买0.36亿</td><td>天融信为2板中唯一有行业级催化者；其余中位2板一律高风险区</td></tr>
+</tbody></table>
+<p class="mut">注：ST/*ST 连板（ST海王、ST如意、*ST开元等）不纳入短线博弈可执行梯队；粤宏远A000573 未收涨停（收 -2.17%），不计入连板天梯。</p>
+</section>
+
+<!-- 四 -->
+<section>
+<h2>四、低位试错·绝对低位</h2>
+<table><thead><tr><th>方向</th><th>标的与真实表现</th><th>驱动与观察要点</th></tr></thead><tbody>
+<tr><td>网安信创首板（20cm/10cm）</td><td>启明星辰002439 <span class="up">+9.99%</span>（主力净流入6.95亿、龙虎榜净买3.15亿）、格尔软件603232 <span class="up">+10.01%</span>、榕基软件002474 <span class="up">+10.00%</span>、海量数据603138 <span class="up">+9.98%</span>、安妮股份002235 <span class="up">涨停</span>、吉大正元003029 <span class="up">+5.99%</span></td><td>微软高危漏洞蠕虫利用预警 + 网络安全/国产替代共振（行业级）；软件开发近3日净流 +5.32亿，为低位少数有板块资金支撑的方向</td></tr>
+<tr><td>稀土/资源重估</td><td>盛和资源600392 <span class="up">+9.98%</span>（主力净流入7.60亿）、华宏科技002645 <span class="up">+9.99%</span>（龙虎榜净买1.37亿）、英洛华000795 <span class="up">+8.00%</span>、中国稀土000831 主力+1.99亿、北方稀土600111 主力+1.77亿</td><td>高盛上调稀土供需缺口 + 稀土反制预期升温（海外映射/产业数据）；但小金属板块近3日累计仍为 <span class="down">-6.63亿</span>，仅属首日资金反转</td></tr>
+<tr><td>机器人/汽零20cm弹性与补涨</td><td>科恒股份300340 <span class="up">+20.03%</span>（电池，龙虎榜净买0.36亿）、三川智慧300066 <span class="up">+15.02%</span>（通用设备，龙虎榜净买0.99亿）、秦川机床000837 <span class="up">+6.92%</span>（量比3.39，盘中触板）、模塑科技000700 <span class="up">+0.51%</span></td><td>机器人链整体全线重挫（自动化设备 <span class="down">-3.54%</span>、电机 <span class="down">-4.49%</span>），个股逆势多为独立资金博弈，板块前提已破坏，仅观察不接力</td></tr>
+<tr><td>其他低位首板</td><td>海欣食品002702 <span class="up">+10.00%</span>、东方嘉盛002889 <span class="up">+10.02%</span>、龙蟠科技603906 <span class="up">+10.04%</span>、梅雁吉祥600868 <span class="up">+10.04%</span>、五矿发展600058 <span class="up">+10.00%</span>、凯恩股份002012 <span class="up">+10.04%</span></td><td>分散于食品/物流/电力/贸易/造纸，无统一行业级催化，不列入潜伏候选</td></tr>
+</tbody></table>
+</section>
+
+<!-- 五 -->
+<section>
+<h2>五、亏钱效应扫描</h2>
+<p class="lead">跌停 <b>94</b> 只（较昨日大幅增加），跌幅 &gt;7% 达 365 只，是本次退潮最直接的确认信号。重点风险样本（真实收盘）：</p>
+<table><thead><tr><th>类别</th><th>代表标的与跌幅</th><th>信号含义</th></tr></thead><tbody>
+<tr><td>连续跌停 / 20cm 重挫</td><td>*ST启环000826 2连跌停、*ST赛为300044 <span class="down">-20.83%</span>、中创环保300056 <span class="down">-19.94%</span>（龙虎榜净卖约1.97亿）、视涯科技688781 <span class="down">-16.92%</span>、珂玛科技301611 <span class="down">-18.16%</span>、*ST航图688066 <span class="down">-20.00%</span></td><td>高弹性与 ST 端流动性枯竭，杀跌无承接</td></tr>
+<tr><td>昨日强势股 A 杀</td><td>东方海洋002086 <span class="down">-7.23%</span>（换手41.49%、龙虎榜净卖2.49亿）、华东重机002685 <span class="down">-10.02%</span>、常山北明000158 <span class="down">-9.98%</span>、荣联科技002642 <span class="down">-9.98%</span>、海能达002583 <span class="down">-9.96%</span>、九安医疗002432 <span class="down">-10.00%</span>（净卖2.02亿）</td><td>前日高位/反抽票集体兑现，接力即大面</td></tr>
+<tr><td>主线退潮</td><td>中际旭创300308 <span class="down">-4.20%</span> 创年内新低、万向钱潮000559 <span class="down">-6.81%</span>、光洋股份002708 <span class="down">-5.15%</span>、宁波东力002164 <span class="down">-5.37%</span>、科森科技603626 <span class="down">-5.46%</span>、特发服务300917 <span class="down">-4.82%</span></td><td>机器人/算力/地产链资金持续撤离，破位后不宜左抄</td></tr>
+</tbody></table>
+</section>
+
+<!-- 六 -->
+<section>
+<h2>六、板块轮动与题材时机</h2>
+<p class="lead">题材周期阶段表（含消息驱动列，全部基于腾讯自选股真实新闻标题与板块资金口径；无可靠消息源的板块如实标注）：</p>
+<table><thead><tr><th>板块（代码）</th><th>当日涨跌 / 资金</th><th>周期阶段</th><th>消息驱动（方向与来源）</th></tr></thead><tbody>
+<tr><td>国有大型银行Ⅱ <code>pt01801782</code></td><td class="up">+1.47% / <span class="down">-1.36亿</span></td><td>防御发酵</td><td><span class="up">正向·行业级</span>：证监会与央行、国资委、金融监管总局交流「完善资本市场稳市机制、谋划出台更多增量政策」；央行四季度例会继续适度宽松；工行/农行/人保定增合计2750亿落地（来源：腾讯自选股新闻 12-25 18:17/18:45/19:27）</td></tr>
+<tr><td>保险Ⅱ <code>pt01801194</code></td><td class="up">+1.38% / <span class="down">-1.04亿</span></td><td>防御分歧</td><td><span class="up">正向·行业级</span>：类平准基金与央行工具协同稳市「三级传导链条已成」+ 稳市机制完善（12-25 16:54/19:27）</td></tr>
+<tr><td>白色家电 <code>pt01801111</code></td><td class="up">+1.29% / <span class="up">+0.54亿</span></td><td>启动后分歧承接</td><td><span class="up">正向·行业级</span>：财政部「2027年大力提振居民消费和民间投资」+ 商务部以旧换新政策优化；TCL智家海外自有品牌收入+62.01%属个股级佐证（12-25 11:45/18:55）</td></tr>
+<tr><td>小金属 <code>pt01801054</code></td><td class="up">+0.71% / <span class="up">+9.43亿</span></td><td>启动日</td><td><span class="up">正向·行业级</span>：高盛上调稀土供需缺口、稀土反制预期升温、「稀土永磁价值重估」（12-25 10:17/12:33/18:30）</td></tr>
+<tr><td>软件开发 <code>pt01801104</code></td><td class="down">-0.25% / <span class="up">+9.14亿</span></td><td>分歧后二次承接（网安细分启动）</td><td><span class="up">正向·行业级</span>：微软高危漏洞遭蠕虫利用、病毒中心发布预警；「网络安全+国产替代双重共振」，信创ETF跟踪指数最高上探2.5%（12-25 12:18/19:06）</td></tr>
+<tr><td>个护用品 <code>pt01801981</code></td><td class="down">-1.37% / <span class="up">+2.61亿</span></td><td>分歧（资金持续承接）</td><td><span class="up">正向·行业级</span>：财政部2027年财政政策更加积极有效、大力提振居民消费（12-25 11:45/17:31）</td></tr>
+<tr><td>证券Ⅱ <code>pt01801193</code></td><td class="up">+0.61% / <span class="up">+3.67亿</span></td><td>低位反抽</td><td><span class="up">正向·行业级</span>：完善资本市场稳市机制、谋划更多增量政策；证监会就资信评级机构备案管理征求意见（12-25 18:31/19:27）</td></tr>
+<tr><td>动物保健Ⅱ <code>pt01801018</code></td><td class="up">+0.90% / <span class="up">+0.51亿</span></td><td>低位试错</td><td>暂无消息面数据（领涨生物股份+3.82%无行业级催化）</td></tr>
+<tr><td>半导体 <code>pt01801081</code></td><td class="down">-3.78% / <span class="down">-77.03亿</span></td><td>主跌/退潮</td><td><span class="down">负向·行业级</span>：「主力资金监控：电子板块净流出超132亿」、A股周复盘「科创50累跌超8%，年末行情遇冷」（12-25 14:16/15:56）</td></tr>
+<tr><td>通信设备 <code>pt01801102</code></td><td class="down">-4.11% / <span class="down">-43.04亿</span></td><td>主跌</td><td><span class="down">负向·行业映射</span>：中际旭创再创年内新低，旧算力硬件继续杀估值（12-25 15:49）</td></tr>
+<tr><td>自动化设备/电机/通用设备</td><td class="down">-3.54% / -4.49% / -3.96%</td><td>高潮后退潮</td><td><span class="down">负向·行业级</span>：「人形机器人概念股全线重挫」「年末行情遇冷、防御风格占优」（12-25 15:10/15:56）</td></tr>
+<tr><td>影视院线/数字媒体/渔业</td><td class="down">-4.91% / -6.05% / -5.86%</td><td>退潮末端</td><td>暂无消息面数据（纯资金撤离）</td></tr>
+</tbody></table>
+<div id="c2" class="chart"></div>
+<p class="mut">上图为当日主力净流入 Top10 个股（单位：亿元，N羲禾为上市首日新股单独标注）；行业资金净流出集中于半导体/通信设备/消费电子/汽零。</p>
+</section>
+
+<!-- 七 -->
+<section>
+<h2>七、连板天梯</h2>
+<div id="c3" class="chart"></div>
+<table><thead><tr><th>高度</th><th>家数</th><th>标的</th></tr></thead><tbody>
+<tr><td>4 板</td><td>1</td><td>广东鸿图002101（一字，汽零）</td></tr>
+<tr><td>3 板</td><td>2</td><td>恒宝股份002104（换手）、爱丽家居603221</td></tr>
+<tr><td>2 板</td><td>6</td><td>大庆华科000985、中化装备600579、天融信002212、三峡新材600293、ST海王000078、ST如意002193</td></tr>
+<tr><td>首板</td><td>20</td><td>启明星辰002439、格尔软件603232、榕基软件002474、海量数据603138、盛和资源600392、华宏科技002645、海欣食品002702、东方嘉盛002889、龙蟠科技603906、梅雁吉祥600868、五矿发展600058、凯恩股份002012、安妮股份002235、金龙羽002882、维科技术600152、科恒股份300340、*ST宝馨002514、浙江东方600120、*ST开元300338、*ST景谷600265</td></tr>
+</tbody></table>
+<p class="mut">连板总计 9 只（含 ST 3 只），首板 20 只，合计涨停 29 只；非 ST 连板仅 6 只，晋级率偏低，中位 2~3 板为高风险区。</p>
+</section>
+
+<!-- 八 -->
+<section>
+<h2>八、龙虎榜博弈</h2>
+<table><thead><tr><th>标的</th><th>当日涨跌</th><th>龙虎榜净买(亿)</th><th>解读</th></tr></thead><tbody>
+<tr><td>启明星辰002439</td><td class="up">+9.98%</td><td class="up">+3.15</td><td>网安首板人气核心，开源证券西安西大街席位买入7477.77万，主力净流入6.95亿居两市前列</td></tr>
+<tr><td>天融信002212</td><td class="up">+10.00%</td><td class="up">+3.97（两席合计）</td><td>2板换手承接，与网安行业级催化同频</td></tr>
+<tr><td>华宏科技002645</td><td class="up">+9.99%</td><td class="up">+1.37</td><td>稀土回收首板，高盛上调稀土供需缺口催化</td></tr>
+<tr><td>三川智慧300066 / 东方嘉盛002889 / 梅雁吉祥600868</td><td class="up">+15.02% / +10.02% / +10.04%</td><td class="up">+0.99 / +1.71（两席） / +0.81</td><td>低位放量首板，游资主导，非主线共振</td></tr>
+<tr><td>格尔软件603232 / 广东鸿图002101 / 爱丽家居603221</td><td class="up">+10.01% / +10.01% / +10.02%</td><td class="down">-0.73 / -0.40 / -0.27</td><td>涨停但龙虎榜净卖，高位派发信号，次日承接需谨慎</td></tr>
+<tr><td>东方海洋002086 / 华胜天成600410 / 九安医疗002432 / 海能达002583</td><td class="down">-7.23% / -0.91% / -10.00% / -9.96%</td><td class="down">-2.49 / -2.42 / -2.02 / -1.83</td><td>前日人气票集中出货，验证退潮</td></tr>
+</tbody></table>
+</section>
+
+<!-- 九 -->
+<section>
+<h2>九、风险评估与仓位纪律</h2>
+<ul>
+<li><b>系统性风险：</b>跌停 94 远超涨停 29、红盘率 13%、创业板与科创50 双双逼近 52 周低点，属放量退潮主跌，<b>总仓位 ≤20%</b>，不打无准备的反弹。</li>
+<li><b>主线真空：</b>机器人/算力链集体破位，大金融虽红但板块主力净流仍为负，防御方向以护盘为主、缺进攻弹性；仓位以条件明确的低位潜伏为主。</li>
+<li><b>高位风险：</b>广东鸿图 4 板缩量一字、恒宝股份 3 板高换手、爱丽家居/格尔软件龙虎榜净卖，中位 2~3 板一律高风险区，只观察不接力。</li>
+<li><b>退潮信号 = 减仓动作：</b>沪指再破 3555.59，或跌停维持 ≥60、涨停不足 30，或成交萎缩至 1.15 万亿以下 → 总仓降至 10% 以下。</li>
+</ul>
+</section>
+
+<!-- 十 -->
+<section>
+<h2>十、次日操作计划（次日交易日 2026-12-28 周一）</h2>
+<p class="lead">总仓位 ≤20% ｜ 定性：<b>退潮次日，核心是「跌停 94 能否收敛 + 潜伏三方向（个护/白电/软件开发）资金能否延续 + 机器人链能否止跌」</b>。不接缩量一字高标、不抄算力旧主线、不碰 ST。</p>
+<h3>① 容量中军回踩低吸（条件→操作→止损）</h3>
+<table><thead><tr><th>标的</th><th>条件</th><th>操作</th><th>止损</th></tr></thead><tbody>
+<tr><td>稳健医疗300888 / 登康口腔001328 / 百亚股份003006（个护用品）</td><td>个护用品近3日净流为正（+7.22亿、人均密度0.602第1）+ 次日板块净流不转负 + 回踩5日线不破</td><td>缩量回踩低吸，不追脉冲；三者均为12-25量学启动前模型高分组</td><td>收盘破5日线或板块净流转负</td></tr>
+<tr><td>美的集团000333 / 海尔智家600690（白色家电）</td><td>白色家电近3日净流为正（+1.16亿）+ 财政部提振消费政策延续 + 回踩不破</td><td>缩量回踩低吸，防御仓位不超过总仓 1/3</td><td>收盘破5日线或板块净流转负</td></tr>
+<tr><td>恒生电子600570 / 深信服300454 / 国投智能300188（软件开发·网安信创）</td><td>软件开发近3日净流为正（+5.32亿）+ 次日网安细分继续放量 + 个股守5日线</td><td>仅低吸不追高；回避已涨停且龙虎榜净卖的格尔软件</td><td>收盘破5日线或板块净流再转负</td></tr>
+</tbody></table>
+<h3>② 绝对高位分歧低吸（仅观察，断板即离场）</h3>
+<p>广东鸿图002101（4板一字、量比0.86）、恒宝股份002104（3板、换手25.66%）、爱丽家居603221（3板、龙虎榜净卖）、大庆华科000985 / 中化装备600579 / 天融信002212（2板，天融信为网安联动核心）——仅作情绪风向标，<b>不买入</b>；广东鸿图开板炸板或恒宝股份断板 A 杀，即视为高位退潮确认，中位 2~4 板一律高风险区。</p>
+<h3>③ 低位一进二（首板 / 低位，单票 ≤3%）</h3>
+<p>网安信创：启明星辰002439 / 格尔软件603232 / 榕基软件002474 / 海量数据603138；资源重估：盛和资源600392 / 华宏科技002645；其他低位首板：海欣食品002702 / 东方嘉盛002889 / 龙蟠科技603906。仅在「分时弱转强 + 放量过左峰 + 所属板块近3日净流为正」时小仓；<b>次日跌停 ≥60 或广东鸿图开板大跌 → ③组整体停用</b>。</p>
+<h3>④ 回避 / 风险区（不碰）</h3>
+<p>固定回避区：上海洗霸603200、锦龙股份000712、大业股份603278、海洋王002724、润建股份002929；ST/*ST 全部；机器人/汽零链破位（三花智控002050、万向钱潮000559、双环传动002472、宁波东力002164、光洋股份002708、柯力传感603662、雷赛智能002979、模塑科技000700、秦川机床000837）；旧算力硬件（中际旭创300308、立讯精密002475、工业富联601138）；情绪兑现票（粤宏远A000573、东方海洋002086、华东重机002685、常山北明000158、九安医疗002432、海能达002583、荣联科技002642、科森科技603626、奥飞娱乐002292、中创环保300056）；半导体/通信设备/元件/自动化设备/通用设备/渔业/影视院线/数字媒体。</p>
+<h3>次日开盘关注清单（退潮信号 = 减仓动作）</h3>
+<ul>
+<li>① 沪指 3557.74 能否站回 3583.72；再破今日低点 3555.59 → 总仓降至 10% 以下；</li>
+<li>② 跌停 94 能否收敛至 40 以下、涨停 29 能否回升至 50 以上；否则继续防守；</li>
+<li>③ 成交 1.2265 万亿能否不缩至 1.15 万亿以下且资金从半导体(-77.03亿)/通信设备(-43.04亿)流出减速；</li>
+<li>④ 潜伏三方向（个护用品/白色家电/软件开发）近3日净流能否延续为正；</li>
+<li>⑤ 广东鸿图 4 板一字能否承接、恒宝股份 3 板换手能否续强；粤宏远A 是否继续 A 杀；</li>
+<li>⑥ <b>新华保险601336（来自量学跟踪池，12-25 放量过左峰未破位，①类有效跟踪）</b>：仅作观察，不新增买入建议、不写入导入 txt；</li>
+<li>⑦ 本期量学全成分表已按当日三方向真实更新至 2026-12-25，入选 11 只。</li>
+</ul>
+<p>通达信导入文件「次日计划自选股_20261228.txt」按上述 ①②③ 标的映射为 6 位代码生成（<b>23 只</b>），④ 回避区全部剔除；其中②组 6 只为「已板/纯观察」类，仅作盯盘用。以上为「条件→操作→止损」框架的观察计划，<b>不构成投资建议</b>。</p>
+</section>
+
+<!-- 十一 -->
+<section>
+<h2>十一、潜伏埋伏方向（只选板块，不列个股）</h2>
+<p class="lead">筛选流程：扫描近 3~5 份复盘（12-18、12-21、12-22、12-23、12-24 及本日）「六、板块轮动与题材时机」与「一、大盘概览」，结合板块指数 12-10~12-25 真实走势（<code>data_fund_flow</code> 板块 ClosePrice 与日度 MainNetFlow），凡 10 日内出现过启动/发酵/分歧的板块全部纳入候选潜伏池；随后按四条硬过滤逐项筛除，通过者按<b>近3日板块资金净流入 ÷ 板块成分股数量（人均资金密度，亿元/只）</b>降序取前 3。板块资金来自腾讯自选股 <code>data_fund_flow</code> 12-23~12-25 真实日度 MainNetFlow 累计；成分股数取 <code>data_sector</code> 申万二级行业真实成分数。</p>
+<h3>入选板块（3 个，按人均资金密度降序）</h3>
+<table><thead><tr><th>排名/级别</th><th>板块（行业名 + 指数代码）</th><th>近3日累计净流入</th><th>成分股数</th><th>人均资金密度</th><th>四过滤依据与预期催化时间窗</th></tr></thead><tbody>
+<tr><td><b>1 · P0</b></td><td>个护用品 <code>pt01801981</code></td><td class="up">+7.22亿</td><td>12</td><td><b>0.602 亿/只（第1）</b></td><td><b>①</b> 12-23 +2.50 / 12-24 +2.11 / 12-25 +2.61亿，3日累计 +7.22亿&gt;0（且近12个交易日每日净流均为正）；<b>②</b> 行业级：财政部「2027年财政政策更加积极有效、大力提振居民消费和民间投资」，配合商务部以旧换新政策优化（国家级消费政策）；<b>③</b> 12-10~12-15 启动发酵期板块指数 1242.72→1275.22、日均净流 2.4亿，成分股联动（稳健/依依/中顺/豪悦/百亚等同步），12-16 起回落分歧，非单兵；<b>④</b> 区间内无集体涨停/批量连板/爆量见顶，今日 -1.37%、2/12 涨，处分歧承接中段。<b>板块前提：</b>板块净流维持为正且不破启动日低点 → <b>触发条件：</b>缩量分歧后放量收阳站回 12-23 平台 → <b>离场条件：</b>净流连续2日转负或跌破启动日低点。<b>时间窗：</b>12-28~次年1月（跨年消费与2027年促消费政策细化）。</td></tr>
+<tr><td><b>2 · P1</b></td><td>白色家电 <code>pt01801111</code></td><td class="up">+1.16亿</td><td>10</td><td><b>0.116 亿/只（第2）</b></td><td><b>①</b> 12-23 +3.49 / 12-24 -2.87 / 12-25 +0.54亿，3日累计 +1.16亿&gt;0；<b>②</b> 行业级：财政部 2027 大力提振居民消费 + 商务部以旧换新优化（消费政策），TCL智家海外收入+62.01%与泰国基地满产为产业佐证（个股级仅作辅证）；<b>③</b> 12-23 启动日板块指数 20616.82→20780.70 收阳、净流 +3.49亿，12-25 再度 +1.29%、5/10 涨收阳，联动性中等偏紧；<b>④</b> 全板块无涨停潮、无批量连板、无爆量见顶。<b>板块前提：</b>板块净流不转负、回踩不破 5 日线 → <b>触发条件：</b>放量阳线站回 12-23 高点 20914 → <b>离场条件：</b>净流连续2日为负或政策预期证伪。<b>时间窗：</b>12-28~1月（跨年家电消费与以旧换新额度落地）。</td></tr>
+<tr><td><b>3 · P2</b></td><td>软件开发 <code>pt01801104</code></td><td class="up">+5.32亿</td><td>135（排行口径130）</td><td><b>0.039 亿/只（第3）</b></td><td><b>①</b> 12-23 -19.43 / 12-24 +15.60 / 12-25 +9.14亿，3日累计 +5.32亿&gt;0；<b>②</b> 行业级：微软高危漏洞遭蠕虫利用、病毒中心发布预警 + 网络安全/国产替代共振、信创ETF跟踪指数最高上探2.5%（安全事件+信创产业逻辑，市场可一眼识别）；<b>③</b> 12-21 启动日板块 +6.34%、净流 +52.22亿、130/130 涨涨停潮，结构极紧密；12-22~23 分歧回调，12-24~25 资金二次回流，今日网安细分启明星辰/天融信/格尔软件/榕基软件等批量涨停带动；<b>④</b> 12-21 为单日启动联动而非连续爆量见顶，其后两日充分分歧，近3日无批量连板高潮，板块指数 5215.64 仍低于 12-21 高点 5371.35。<b>板块前提：</b>板块净流延续为正且回踩不破 12-24 低点 → <b>触发条件：</b>网安细分放量过左峰并带动板块整体收阳 → <b>离场条件：</b>板块净流连续2日为负或安全事件催化衰减。<b>时间窗：</b>12-28~1月（安全漏洞后续处置与信创招标窗口）。</td></tr>
+</tbody></table>
+<p class="mut">总市值密度交叉验证：本次腾讯自选股接口未提供板块总市值字段，<b>总市值数据不可用，仅按人均密度排序</b>。软件开发成分股数明细清单为 135 只（含 ST/北证/科创），板块排行统计口径为 130 只；按 130 只计算密度 0.041 亿/只，排名仍为第 3，不改变入选结果。量学底稿已按 135 只明细剔除 ST、北证(920)、科创(688) 后取 109 只进入成分池。</p>
+<h3>候选池剔除明细（体现筛选纪律）</h3>
+<ul>
+<li><b>① 近3日资金累计 ≤0 剔除：</b>半导体(-133.05亿)、通信设备(-126.73亿)、元件(-84.72亿)、消费电子(-39.43亿)、自动化设备(-21.31亿)、专用设备(-13.99亿)、股份制银行(-12.62亿)、计算机设备(-10.78亿)、汽车零部件(-10.24亿)、证券(-10.10亿)、电池(-8.23亿)、小金属(-6.63亿)、国有大型银行(-5.78亿)、电机(-5.55亿)、城商行(-3.61亿)、航运港口(-3.97亿)、旅游及景区(-3.83亿)、金属新材料(-1.41亿)、白酒(-0.89亿)、房地产服务(-0.27亿)、保险(-0.13亿)等。</li>
+<li><b>② 消息仅个股级/无行业级催化剔除：</b>橡胶（+3.06亿/17只/0.180）、饰品（+1.62亿/14只/0.116）、动物保健Ⅱ（+0.91亿/9只/0.101，生物股份+3.82%属个股）、摩托车及其他（+1.48亿/16只/0.092）、铁路公路（+1.44亿/33只/0.044）、环保设备Ⅱ（+1.49亿/26只/0.057，华宏科技属稀土个股催化）、物流（+1.15亿/47只/0.024，东方嘉盛涨停属个股）、医药商业（+0.42亿/32只/0.013）。</li>
+<li><b>③ 启动结构松散 / ④ 已高潮或已退潮剔除：</b>渔业(-5.86%)、数字媒体(-6.05%)、影视院线(-4.91%)、房地产开发(-2.97%)、酒店餐饮(-1.24%)、小家电(-1.64%)、煤炭开采(-0.04%)；机器人链（自动化/通用/电机/汽零）已于 12-24 集体高潮后 12-25 全线退潮；算力硬件（通信设备/元件/半导体）连续破位。</li>
+</ul>
+<p class="mut">以上为基于量价与轮动规律的观察，<b>不构成投资建议</b>；个股层面由步骤1c「启动前打分模型」统一选出，本节不列个股与代码。</p>
+</section>
+
+<footer>
+数据源：腾讯自选股 westock-mcp（行情快照 / 日线 / 板块排行与成分 / 板块与个股资金流历史 / 连板与主力排行 / 龙虎榜 / 新闻 / 交易日历）<br>
+本报告为「条件→操作→止损」框架的复盘观察，<b>不构成投资建议</b>。
+</footer>
+</div>
+<script>
+var c1 = echarts.init(document.getElementById('c1'));
+c1.setOption({
+  title:{text:'主要指数涨跌幅（%）· 2026-12-25',left:'center',textStyle:{fontSize:14}},
+  tooltip:{trigger:'axis'}, grid:{left:45,right:20,top:45,bottom:45},
+  xAxis:{type:'category',data:['上证指数','深证成指','创业板指','科创50','北证50','上证50','沪深300','中证500','中证1000','中证红利'],axisLabel:{interval:0,rotate:25}},
+  yAxis:{type:'value',axisLabel:{formatter:'{value}%'}},
+  series:[{type:'bar',barWidth:'55%',data:[
+    {value:-0.72,itemStyle:{color:'#2d6a4f'}},
+    {value:-1.60,itemStyle:{color:'#2d6a4f'}},
+    {value:-2.18,itemStyle:{color:'#2d6a4f'}},
+    {value:-2.25,itemStyle:{color:'#2d6a4f'}},
+    {value:-3.47,itemStyle:{color:'#2d6a4f'}},
+    {value:-0.27,itemStyle:{color:'#2d6a4f'}},
+    {value:-0.68,itemStyle:{color:'#2d6a4f'}},
+    {value:-1.46,itemStyle:{color:'#2d6a4f'}},
+    {value:-2.21,itemStyle:{color:'#2d6a4f'}},
+    {value:0.36,itemStyle:{color:'#e63946'}}
+  ],label:{show:true,position:'top',formatter:'{c}%'}}]
+});
+var c2 = echarts.init(document.getElementById('c2'));
+c2.setOption({
+  title:{text:'当日主力净流入 Top10 个股（亿元）',left:'center',textStyle:{fontSize:14}},
+  tooltip:{trigger:'axis'}, grid:{left:80,right:40,top:45,bottom:25},
+  xAxis:{type:'value',axisLabel:{formatter:'{value}'}},
+  yAxis:{type:'category',data:['华丰科技','东方嘉盛','电科网安','秦川机床','浙江东方','英洛华','中芯国际','启明星辰','盛和资源','N羲禾(新股)'],axisLabel:{interval:0}},
+  series:[{type:'bar',data:[2.70,2.70,2.81,2.83,2.86,3.53,5.06,6.95,7.60,28.87],
+    itemStyle:{color:'#e63946'},label:{show:true,position:'right',formatter:'{c}'}}]
+});
+var c3 = echarts.init(document.getElementById('c3'));
+c3.setOption({
+  title:{text:'连板高度分布（家数，含ST）',left:'center',textStyle:{fontSize:14}},
+  tooltip:{trigger:'axis'}, grid:{left:45,right:20,top:45,bottom:30},
+  xAxis:{type:'category',data:['首板','2板','3板','4板']},
+  yAxis:{type:'value'},
+  series:[{type:'bar',barWidth:'50%',data:[20,6,2,1],itemStyle:{color:'#e63946'},label:{show:true,position:'top'}}]
+});
+window.addEventListener('resize',function(){c1.resize();c2.resize();c3.resize();});
+</script>
+</body>
+</html>
